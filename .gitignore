@@ -1,0 +1,14 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários do Microsoft Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Arquivos de backup/temporários
+*.bak
+*.swp
