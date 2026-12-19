@@ -1,59 +1,98 @@
 # Projeto Lucas e Denis
 
-Repositório destinado à organização de documentos, mapeamentos, materiais de estudo e entregas do projeto piloto de criação de gado de corte, leite e pastagem (**Sítio Manga Velha** e **Sítio Mamoeiro**).
+Repositório destinado ao planejamento, documentação, acompanhamento e execução de projetos rurais reais (criação de gado de corte, leite, pastagem, silvicultura e infraestrutura) no **Sítio Manga Velha** e no **Sítio Mamoeiro**, além da criação e estruturação de novos projetos piloto.
 
 ## Estrutura do Repositório
 
 ```text
 .
+├── .editorconfig
+├── .gitattributes
+├── .gitignore
+├── AGENTS.md
+├── HISTORY.md
+├── README.md
+├── ROADMAP.md
+├── .agents/
+│   ├── rules/
+│   │   ├── documentacao.md
+│   │   ├── git.md
+│   │   ├── language.md
+│   │   └── trabalho_com_os_socios.md
+│   ├── skills/
+│   │   ├── commit/
+│   │   ├── decisao/
+│   │   ├── diagram/
+│   │   ├── novo_projeto/
+│   │   └── sync/
+│   └── templates/
+│       ├── decisao.md
+│       └── projeto_visao_geral.md
+├── .metadocs/
+│   └── decisoes/
+│       ├── README.md
+│       └── encerradas/
 ├── certificados/
-│   └── senar-mapeamento-propriedade-rural.pdf
-├── documentos-propriedades/
-│   └── sitio-mamoeiro/
-│       ├── contrato-compra-e-venda-sitio-mamoeiro.pdf
-│       ├── declaracao-individual-respeito-limites.pdf
-│       └── mapa-georreferenciamento-sitio-mamoeiro.pdf
-├── mapeamento-georreferenciamento/
-│   ├── croqui-sitio-manga-velha-atualizado.jpg
-│   ├── meus-lugares.kmz
-│   └── sitio-manga-velha.kmz
-├── materiais-estudo/
+│   └── senar_mapeamento_propriedade_rural.pdf
+├── documentos_propriedades/
+│   └── sitio_mamoeiro/
+│       ├── contrato_compra_e_venda_sitio_mamoeiro.pdf
+│       ├── declaracao_individual_respeito_limites.pdf
+│       └── mapa_georreferenciamento_sitio_mamoeiro.pdf
+├── mapeamento_georreferenciamento/
+│   ├── croqui_sitio_manga_velha_atualizado.jpg
+│   ├── meus_lugares.kmz
+│   └── sitio_manga_velha.kmz
+├── materiais_estudo/
 │   ├── embrapa/
-│   │   ├── bovinos-de-corte-manual-orientacao.pdf
-│   │   ├── cnpasa-2014-fa3.pdf
-│   │   ├── livro-brs-capiacu-e-brs-kurumi.pdf
-│   │   └── manejo-forrageiras-pastejo-bovinocultura-corte-doc-146-2024.pdf
-│   └── senar-mapeamento-propriedade-rural/
-│       ├── rascunho-modulo-1-aula-1.pdf
-│       ├── senar-geo-apostila-modulo-1.pdf
-│       ├── senar-geo-apostila-modulo-2.pdf
-│       └── senar-geo-apostila-modulo-3.pdf
+│   │   ├── bovinos_de_corte_manual_orientacao.pdf
+│   │   ├── cnpasa_2014_fa3.pdf
+│   │   ├── livro_brs_capiacu_e_brs_kurumi.pdf
+│   │   └── manejo_forrageiras_pastejo_bovinocultura_corte_doc_146_2024.pdf
+│   └── senar_mapeamento_propriedade_rural/
+│       ├── rascunho_modulo_1_aula_1.pdf
+│       ├── senar_geo_apostila_modulo_1.pdf
+│       ├── senar_geo_apostila_modulo_2.pdf
+│       └── senar_geo_apostila_modulo_3.pdf
 └── projetos/
-    ├── curral-bovinos-corte-modulo-500.docx
-    ├── projeto-integrador.pdf
-    └── piloto-plantio-escalonado-em-talhoes/
-        ├── 00-piloto-plantio-escalonado-em-talhoes.md
-        ├── 01-compras-e-fornecedores.md
-        ├── 02-campo-e-manejo.md
-        ├── 03-registros-e-decisoes.md
-        └── 04-inventario-300.md
+    ├── curral_bovinos_corte_modulo_500.docx
+    ├── projeto_integrador.pdf
+    └── piloto_plantio_escalonado_em_talhoes/
+        ├── 00_piloto_plantio_escalonado_em_talhoes.md
+        ├── 01_compras_e_fornecedores.md
+        ├── 02_campo_e_manejo.md
+        ├── 03_registros_e_decisoes.md
+        └── 04_inventario_300.md
 ```
 
-## Descrição das Pastas
+## Descrição das Pastas e Documentos
 
-- **`projetos/`**: Entregas principais e planejamento técnico (projeto integrador, documento de curral para bovinos de corte e o piloto de plantio escalonado em talhões).
-- **`mapeamento-georreferenciamento/`**: Croquis e arquivos `.kmz` (Google Earth) das propriedades e pontos de referência.
-- **`documentos-propriedades/`**: Documentação jurídica e mapas de georreferenciamento organizados por propriedade.
-- **`materiais-estudo/`**: Apostilas, manuais e anotações de referência da EMBRAPA e do curso do SENAR.
+- **`projetos/`**: Projetos ativos e planejados em campo (projeto integrador, curral módulo 500 e o piloto de plantio escalonado em talhões).
+- **`mapeamento_georreferenciamento/`**: Croquis e arquivos `.kmz` (Google Earth) das propriedades e pontos de referência.
+- **`documentos_propriedades/`**: Documentação jurídica e mapas de georreferenciamento organizados por propriedade.
+- **`materiais_estudo/`**: Apostilas, manuais e anotações de referência da EMBRAPA e do curso do SENAR.
 - **`certificados/`**: Certificados de conclusão de cursos relacionados ao projeto.
+- **`ROADMAP.md` e `HISTORY.md`**: Frentes em aberto/planejadas e registro cronológico do que já foi concluído.
+- **`.metadocs/decisoes/`**: Decisões duráveis (`DEC-NNNN`) tomadas pelos sócios (escolha de espécies, uso de área, orçamento, infraestrutura), mantidas de forma rastreável.
+- **`AGENTS.md` e `.agents/`**: Ponto de entrada universal para agentes de IA (Antigravity, Copilot, Claude Code, Codex, Gemini), com regras, templates e skills adaptadas à realidade de projetos rurais.
+
+## Skills Disponíveis para Agentes
+
+| Skill | Para que serve |
+| --- | --- |
+| `/sync` | Retoma o contexto do repositório a partir dos arquivos, `ROADMAP.md`, `HISTORY.md`, decisões e `git status` |
+| `/novo-projeto` | Idealiza e estrutura um novo projeto piloto em `projetos/` no padrão do repositório |
+| `/decisao` | Registra, substitui ou descarta uma decisão durável (`DEC-NNNN`) em `.metadocs/decisoes/` |
+| `/diagram` | Cria fluxogramas e mapas de processos em Mermaid/ELK no padrão visual executivo |
+| `/commit` | Organiza commits atômicos padronizados em `pt-BR` |
 
 ## Padrão de Nomenclatura
 
 Todos os diretórios e arquivos seguem o padrão:
-- Letras minúsculas (`kebab-case`)
+- Letras minúsculas (`snake_case`)
 - Sem espaços e sem acentos/caracteres especiais (para compatibilidade com GitHub, URLs e diferentes sistemas operacionais)
 
 ## Avisos Importantes para o GitHub
 
-- **Privacidade**: A pasta `documentos-propriedades/` contém documentos pessoais/jurídicos (contrato de compra e venda, declaração de limites e mapa) e `certificados/` contém certificado pessoal. Recomenda-se manter o repositório como **privado** no GitHub ou adicionar essas pastas ao `.gitignore` caso deseje torná-lo público.
-- **Arquivo grande (`meus-lugares.kmz` — ~67,8 MB)**: Esse arquivo contém 15 fotos em alta resolução embutidas. Ele ultrapassa o limite de aviso do GitHub (50 MB), embora ainda seja menor que o limite rígido (100 MB). Se for atualizar esse arquivo com frequência, considere usar [Git LFS](https://git-lfs.com/) ou armazenar as fotos separadamente.
+- **Privacidade**: A pasta `documentos_propriedades/` contém documentos pessoais/jurídicos (contrato de compra e venda, declaração de limites e mapa) e `certificados/` contém certificado pessoal. Recomenda-se manter o repositório como **privado** no GitHub ou adicionar essas pastas ao `.gitignore` caso deseje torná-lo público.
+- **Arquivo grande (`meus_lugares.kmz` - ~67,8 MB)**: Esse arquivo contém 15 fotos em alta resolução embutidas. Ele ultrapassa o limite de aviso do GitHub (50 MB), embora ainda seja menor que o limite rígido (100 MB). Se for atualizar esse arquivo com frequência, considere usar [Git LFS](https://git-lfs.com/) ou armazenar as fotos separadamente.
