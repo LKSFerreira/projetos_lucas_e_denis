@@ -41,7 +41,7 @@ São referências de tela, sem garantia de quantidade, tamanho a esse preço ou 
 3. Confirme com a [ADAB](https://www.ba.gov.br/seagri/adab) e o fornecedor as exigências fitossanitárias por espécie, origem, embalagem, substrato e destino. Pergunte especificamente se a remessa exige Permissão de Trânsito de Vegetais. Resolva antes de despachar.
 4. Peça um único lote rastreável por espécie. Se houver dois, distribua ambos pelos quatro blocos e marque o lote em cada posição. “Procedência” identifica a origem genética do material. O endereço do viveiro é outra informação.
 5. Calcule **custo entregue por muda aceita** = (mudas + embalagem + frete + retirada + taxas − créditos) ÷ mudas aproveitáveis. Exemplo fictício de R$ 400 por 100, R$ 80 de frete e 96 aceitas dá R$ 5 por muda e quatro posições ainda por preencher. Rateie frete compartilhado uma única vez, por volume ou quantidade, e registre o critério.
-6. Exija data de envio combinada e evite retenção em fim de semana. Conclua as etapas de área, água e orçamento do arquivo [00-piloto-plantio-escalonado-em-talhoes.md](00-piloto-plantio-escalonado-em-talhoes.md). As 300 posições não incluem reserva automática. Negocie reposição separadamente para não manter mudas esquecidas em recipientes pequenos.
+6. Exija data de envio combinada e evite retenção em fim de semana. Conclua as etapas de área, água e orçamento do arquivo [00_piloto_plantio_escalonado_em_talhoes.md](00_piloto_plantio_escalonado_em_talhoes.md). As 300 posições não incluem reserva automática. Negocie reposição separadamente para não manter mudas esquecidas em recipientes pequenos.
 
 ## Registro de cotações
 

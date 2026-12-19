@@ -4,7 +4,7 @@
 
 ## 1. Organizar o arquivo da propriedade
 
-Crie pastas por campanha, por exemplo, `piloto-plantio-escalonado-em-talhoes/2027/compras`, `campo`, `fotos`, `laudos`, `protocolos` e `relatorios`. Use a data real do primeiro plantio como referência. Nomeie fotos como 2027-11-20_B2-S-L3-P4_colo.jpg. Repita a foto geral do bloco do mesmo ponto, mais uma foto de detalhe com régua quando houver problema. Faça cópia fora do telefone e mantenha documentos pessoais em pasta privada. No fechamento, os dois sócios conferem a cópia.
+Crie pastas por campanha, por exemplo, `piloto_plantio_escalonado_em_talhoes/2027/compras`, `campo`, `fotos`, `laudos`, `protocolos` e `relatorios`. Use a data real do primeiro plantio como referência. Nomeie fotos como 2027-11-20_B2-S-L3-P4_colo.jpg. Repita a foto geral do bloco do mesmo ponto, mais uma foto de detalhe com régua quando houver problema. Faça cópia fora do telefone e mantenha documentos pessoais em pasta privada. No fechamento, os dois sócios conferem a cópia.
 
 **Cadastro da campanha** — Ano ___ • responsável pelas visitas ___ • substituto ___ • telefone da assistência ___ • ponto de encontro ___ • acesso de emergência ___ • data prevista da seca ___ • próxima revisão ___.
 
@@ -74,7 +74,7 @@ Diferencie aporte de sócio, pagamento de despesa, reembolso, receita de venda e
 
 ## 4. Censo das mudas e das árvores
 
-Duplique [04-inventario-300.md](04-inventario-300.md) para cada censo, por exemplo 2027-12-15_D30.md. Transfira apenas os campos permanentes e a situação anterior como referência. Marque toda posição efetivamente revista. Se duas espécies foram plantadas em semanas diferentes, compare a mesma idade e informe a diferença.
+Duplique [04_inventario_300.md](04_inventario_300.md) para cada censo, por exemplo 2027-12-15_D30.md. Transfira apenas os campos permanentes e a situação anterior como referência. Marque toda posição efetivamente revista. Se duas espécies foram plantadas em semanas diferentes, compare a mesma idade e informe a diferença.
 
 - **Altura** — do solo no colo até a ponta viva mais alta, na vertical, em centímetros. Não estique os galhos. Use régua ou vara graduada em pé. Quando ultrapassar o alcance seguro, marque NM e solicite medição com instrumento apropriado. Não escale a árvore.
 - **Diâmetro inicial** — se houver paquímetro, adote D5 em milímetros a 5 cm do solo, sem apertar a casca. Faça duas leituras perpendiculares e tire a média. Esta é uma convenção do piloto. Se houver bifurcação abaixo desse ponto, registre as hastes à parte.

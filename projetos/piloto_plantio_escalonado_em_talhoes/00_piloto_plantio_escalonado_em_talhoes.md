@@ -8,11 +8,11 @@ Lucas e Denis dividem a posse e a participação no projeto em 50% cada. O síti
 
 | Momento | Arquivo e resultado esperado |
 |---|---|
-| Hoje | [01 • Compras e fornecedores](01-compras-e-fornecedores.md) — pedir orçamento e investigar compradores sem pagar sinal |
+| Hoje | [01 • Compras e fornecedores](01_compras_e_fornecedores.md) — pedir orçamento e investigar compradores sem pagar sinal |
 | Antes de autorizar a compra | Este plano — conferir terreno, documentos, solo, água e caixa |
-| Antes da chegada até a primeira seca | [02 • Campo e manejo](02-campo-e-manejo.md) — marcar, plantar, conferir e corrigir |
-| Desde o primeiro gasto | [03 • Registros e decisões](03-registros-e-decisoes.md) — copiar fichas, fechar custos e escrever relatórios |
-| Marcação e inventários | [04 • Inventário das 300 posições](04-inventario-300.md) — duplicar o modelo a cada censo |
+| Antes da chegada até a primeira seca | [02 • Campo e manejo](02_campo_e_manejo.md) — marcar, plantar, conferir e corrigir |
+| Desde o primeiro gasto | [03 • Registros e decisões](03_registros_e_decisoes.md) — copiar fichas, fechar custos e escrever relatórios |
+| Marcação e inventários | [04 • Inventário das 300 posições](04_inventario_300.md) — duplicar o modelo a cada censo |
 
 Baixe os arquivos juntos na mesma pasta para que os links relativos funcionem. Um editor de texto abre Markdown. No VS Code, use Ctrl+Shift+V para visualizar. Preserve uma cópia limpa. Em campo, imprima as seções do dia ou use uma cópia no telefone sem depender de sinal.
 
