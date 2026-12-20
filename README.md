@@ -42,8 +42,8 @@ Repositório destinado ao planejamento, documentação, acompanhamento e execuç
 │       └── mapa_georreferenciamento_sitio_mamoeiro.pdf
 ├── mapeamento_georreferenciamento/
 │   ├── croqui_sitio_manga_velha_atualizado.jpg
-│   ├── meus_lugares.kmz
-│   └── sitio_manga_velha.kmz
+│   ├── fotos_earth_20250724/        # 16 fotografias originais usadas no Google Earth Web
+│   └── meus_lugares_web.kmz
 ├── materiais_estudo/
 │   ├── embrapa/
 │   │   ├── bovinos_de_corte_manual_orientacao.pdf
@@ -109,4 +109,4 @@ Todos os diretórios e arquivos seguem o padrão:
 ## Avisos Importantes para o GitHub
 
 - **Privacidade**: A pasta `documentos_propriedades/` contém documentos pessoais/jurídicos (contrato de compra e venda, declaração de limites e mapa) e `certificados/` contém certificado pessoal. Recomenda-se manter o repositório como **privado** no GitHub ou adicionar essas pastas ao `.gitignore` caso deseje torná-lo público.
-- **Arquivo grande (`meus_lugares.kmz` - ~67,8 MB)**: Esse arquivo contém 15 fotos em alta resolução embutidas. Ele ultrapassa o limite de aviso do GitHub (50 MB), embora ainda seja menor que o limite rígido (100 MB). Se for atualizar esse arquivo com frequência, considere usar [Git LFS](https://git-lfs.com/) ou armazenar as fotos separadamente.
+- **Arquivo grande (`meus_lugares_web.kmz`, cerca de 68 MB)**: os arquivos `.kmz` são versionados pelo [Git LFS](https://git-lfs.com/) (regra `*.kmz` no `.gitattributes`). Para clonar o repositório com o mapa completo, é preciso ter o Git LFS instalado. Cada nova versão do arquivo ocupa espaço no armazenamento LFS do GitHub, por isso evitem salvar o mapa de novo sem necessidade.

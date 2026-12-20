@@ -23,7 +23,8 @@ description: Version-control and commit rules adapted for a rural project and do
 
 ## Large binary files
 
-- Avoid unnecessary edits or re-saves of large binary files (such as `mapeamento_georreferenciamento/meus_lugares.kmz`, ~67.8 MB) so Git history does not bloat.
+- `.kmz` files are tracked by Git LFS (`*.kmz` rule in `.gitattributes`). Keep that rule for any new `.kmz` and confirm with `git check-attr filter -- <file>` before committing.
+- Avoid unnecessary edits or re-saves of large binary files (such as `mapeamento_georreferenciamento/meus_lugares_web.kmz`, ~68 MB): every new version consumes LFS storage.
 - If new high-resolution field photos accumulate per campaign, evaluate storing them outside Git or using Git LFS before committing large batches.
 
 ## Branching (optional for solo or pair documentation work)

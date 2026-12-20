@@ -40,7 +40,7 @@ Read and obey `/.agents/rules/language.md` before taking action. This file uses 
 ## Privacy and Large Files
 
 - `documentos_propriedades/` and `certificados/` contain personal and legal documents. Never expose their sensitive contents unnecessarily or commit extra personal data without explicit confirmation.
-- `mapeamento_georreferenciamento/meus_lugares.kmz` is a large binary file (~67.8 MB). Do not rewrite or duplicate large binary assets unnecessarily.
+- `mapeamento_georreferenciamento/meus_lugares_web.kmz` is a large binary file (~68 MB) tracked by Git LFS (`*.kmz` rule in `.gitattributes`). Do not rewrite or duplicate large binary assets unnecessarily: every new version consumes LFS storage.
 
 ## Version Control
 
