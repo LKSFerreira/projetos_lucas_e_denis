@@ -12,3 +12,9 @@ desktop.ini
 # Arquivos de backup/temporários
 *.bak
 *.swp
+
+# Ambiente Python e exportações geradas
+.venv/
+exportacoes/
+__pycache__/
+.agents/skills/exportar_docx/resources/
