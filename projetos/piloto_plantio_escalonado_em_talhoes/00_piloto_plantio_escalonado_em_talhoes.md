@@ -8,11 +8,11 @@ Lucas e Denis dividem a posse e a participação no projeto em 50% cada. O síti
 
 | Momento | Arquivo e resultado esperado |
 |---|---|
-| Hoje | [01 • Compras e fornecedores](01_compras_e_fornecedores.md) — pedir orçamento e investigar compradores sem pagar sinal |
-| Antes de autorizar a compra | Este plano — conferir terreno, documentos, solo, água e caixa |
-| Antes da chegada até a primeira seca | [02 • Campo e manejo](02_campo_e_manejo.md) — marcar, plantar, conferir e corrigir |
-| Desde o primeiro gasto | [03 • Registros e decisões](03_registros_e_decisoes.md) — copiar fichas, fechar custos e escrever relatórios |
-| Marcação e inventários | [04 • Inventário das 300 posições](04_inventario_300.md) — duplicar o modelo a cada censo |
+| Hoje | [01 • Compras e fornecedores](01_compras_e_fornecedores.md) para pedir orçamento e investigar compradores sem pagar sinal |
+| Antes de autorizar a compra | Neste plano, conferir terreno, documentos, solo, água e caixa |
+| Antes da chegada até a primeira seca | [02 • Campo e manejo](02_campo_e_manejo.md) para marcar, plantar, conferir e corrigir |
+| Desde o primeiro gasto | [03 • Registros e decisões](03_registros_e_decisoes.md) para copiar fichas, fechar custos e escrever relatórios |
+| Marcação e inventários | [04 • Inventário das 300 posições](04_inventario_300.md) para duplicar o modelo a cada censo |
 
 Baixe os arquivos juntos na mesma pasta para que os links relativos funcionem. Um editor de texto abre Markdown. No VS Code, use Ctrl+Shift+V para visualizar. Preserve uma cópia limpa. Em campo, imprima as seções do dia ou use uma cópia no telefone sem depender de sinal.
 
@@ -26,9 +26,9 @@ Baixe os arquivos juntos na mesma pasta para que os links relativos funcionem. U
 
 Os dois eucaliptos tiveram bom desempenho em [ensaio da Embrapa em Caetité, tabela 3](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/132450/1/MelhoramentodoEucaliptos.pdf). O ensaio começou em 1984, avaliou procedências específicas aos cinco anos e estimou volume cilíndrico para fins energéticos. Não converta esse volume em venda de mourões. Para o sabiá, a [Embrapa, Comunicado Técnico 104](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/309651/1/comtec104.pdf) descreve uso em estacas, rebrota e possibilidade de dispersão. Não há ensaio equivalente no sítio.
 
-Proposta operacional deste piloto — quatro blocos com 25 indivíduos de cada espécie por bloco, todos a 3 × 2 m. Assim cada espécie aparece nas quatro condições locais. O espaçamento comum facilita o teste inicial e tem precedente regional para eucalipto. O melhor espaçamento comercial do sabiá ainda será avaliado. Com um lote por espécie, os resultados misturam efeito de espécie, genética, fornecedor e manejo.
+A proposta operacional deste piloto prevê quatro blocos com 25 indivíduos de cada espécie por bloco, todos a 3 × 2 m. Assim cada espécie aparece nas quatro condições locais. O espaçamento comum facilita o teste inicial e tem precedente regional para eucalipto. O melhor espaçamento comercial do sabiá ainda será avaliado. Com um lote por espécie, os resultados misturam efeito de espécie, genética, fornecedor e manejo.
 
-**Área teórica** — 300 × 6 m² = 1.800 m² = 0,18 ha. Com corredores, margens e curvas será preciso mais. Sete plantios iguais ocupariam 1,26 ha líquidos antes das áreas de serviço. Sete anos é apenas um cenário. Não assumir que existe área aberta suficiente nem que o próximo plantio já está aprovado.
+**Área teórica** • 300 × 6 m² = 1.800 m² = 0,18 ha. Com corredores, margens e curvas será preciso mais. Sete plantios iguais ocupariam 1,26 ha líquidos antes das áreas de serviço. Sete anos é apenas um cenário. Não assumir que existe área aberta suficiente nem que o próximo plantio já está aprovado.
 
 ## Etapa 1 • Escolher e documentar a área
 
@@ -50,10 +50,10 @@ Antes de adubar ou aplicar calcário, peça ao laboratório as instruções de e
 2. Leve pá reta ou trado limpo, baldes plásticos limpos, sacos e etiquetas. Evite material que carregou fertilizante. Caminhe em zigue-zague, distribuindo 15 a 20 pontos por setor homogêneo, conforme orientação do laboratório. Evite cocho, cinza, estrume localizado, formigueiro, trilhas e antigas covas adubadas.
 3. Afaste apenas folhas soltas. Meça da superfície mineral. Com a pá, abra uma pequena face vertical e retire uma fatia uniforme de 0 a 20 cm. Descarte as laterais da fatia, mantendo uma faixa central de cima a baixo. Use volumes semelhantes em todos os pontos.
 4. Se solicitado, retire separadamente 20 a 40 cm com cuidado para não cair solo superficial. Use outro balde. Essa camada ajuda a detectar limitações às raízes. Rocha rasa ou água surgindo merecem anotação e avaliação.
-5. Misture bem cada balde separadamente, destorroe e retire a porção pedida, por exemplo 500 g se aceito. Identifique “Mamoeiro • A • 0–20 cm • data”. Dois setores e duas profundidades dão quatro sacos. Entregue conforme instruções do laboratório.
+5. Misture bem cada balde separadamente, destorroe e retire a porção pedida, por exemplo 500 g se aceito. Identifique “Mamoeiro • A • 0 a 20 cm • data”. Dois setores e duas profundidades dão quatro sacos. Entregue conforme instruções do laboratório.
 6. Leve o laudo a um agrônomo ou engenheiro florestal. Peça uma recomendação escrita por setor e espécie com produto, dose, distância da muda, época, modo de aplicação e intervalo até plantar. Não copie a dose do experimento antigo. Se o prazo de correção exceder a janela de chuva, reprograme as mudas.
 
-Referência prática — [Embrapa, Coleta de solo](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1031051/1/ColetaSolo.pdf). Uma amostra composta representa somente a área e a profundidade que foram misturadas.
+A referência prática é [Embrapa, Coleta de solo](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1031051/1/ColetaSolo.pdf). Uma amostra composta representa somente a área e a profundidade que foram misturadas.
 
 ## Etapa 3 • Comprovar água e capacidade de trabalho
 
@@ -75,4 +75,4 @@ Use o orçamento do arquivo 03. Inclua manutenção até o final da primeira sec
 | Véspera da expedição | Solo úmido em profundidade, água de apoio testada, transporte e recebimento combinados |
 | Após plantar | Conferência de 300 pontos, comunicação ambiental, censos e decisão ao fim da seca |
 
-**Decisão** — Área ___ / documentos ___ / laudos ___ / água ___ / responsável presencial ___ / custo até a seca R$ ___ / caixa disponível R$ ___ / Lucas ___ / Denis ___ / data ___. Qualquer item impeditivo em aberto mantém a compra pendente.
+**Decisão** • Área ___ / documentos ___ / laudos ___ / água ___ / responsável presencial ___ / custo até a seca R$ ___ / caixa disponível R$ ___ / Lucas ___ / Denis ___ / data ___. Qualquer item impeditivo em aberto mantém a compra pendente.

@@ -1,6 +1,6 @@
 # Piloto de Plantio Escalonado em Talhões | 02 • Da trena à primeira colheita
 
-**Levar ao campo** — este roteiro, a ficha de visita do arquivo 03 e as páginas do bloco correspondente do arquivo 04. D0 é a data efetiva de plantio de cada posição. D7 significa sete dias depois.
+**Levar ao campo** este roteiro, a ficha de visita do arquivo 03 e as páginas do bloco correspondente do arquivo 04. D0 é a data efetiva de plantio de cada posição. D7 significa sete dias depois.
 
 ## 1. Preparar o dia
 
@@ -51,7 +51,7 @@ A, B e C indicam lugares. A letra após o bloco no identificador é sempre **esp
 5. Desloque-se cerca de 3 m transversalmente para baixo e trace nova linha em nível. Repita até L5. As medidas de projeto são horizontais. Em desnível, mantenha a trena horizontal em trechos curtos e projete a ponta ao chão com prumo. Nunca estique trena sobre barranco. Se curvas convergirem, houver pedras, declive forte ou escoamento concentrado, peça que o técnico ajuste o desenho. Registre distâncias reais. Não force a grade abrindo valas ladeira abaixo.
 6. Instale a placa de cada parcela e marcador individual ao lado do ponto, sem tocar o futuro tronco. Reserve passagem entre blocos conforme o acesso necessário. Desenhe caminhos, porteira, água, pedra de referência e seta para o alto da encosta. Conte cinco linhas de cinco por parcela antes de abrir covas.
 
-**Teste de conferência** — B1, primeira linha, 12 m desde o início, sem corredor. É a segunda posição da parcela B, portanto B1-C-L1-P2. Se campo e ficha divergirem, pare e corrija antes de distribuir as mudas.
+**Teste de conferência** • B1, primeira linha, 12 m desde o início, sem corredor. É a segunda posição da parcela B, portanto B1-C-L1-P2. Se campo e ficha divergirem, pare e corrija antes de distribuir as mudas.
 
 ## 3. Preparar solo e proteção
 
@@ -61,7 +61,7 @@ A, B e C indicam lugares. A letra após o bloco no identificador é sempre **esp
 - Faça a correção conforme laudo e prazo do técnico. Reponha terra solta e reserve a camada superficial fértil para a região das raízes. O berço final recebe apenas o tamanho do torrão. **Uma cova de 30 cm não significa enterrar o caule a 30 cm.** Não encoste adubo concentrado, cal ou esterco fresco nas raízes.
 - Registre produto, dose e data. Para converter uma recomendação em g/planta para kg totais, multiplique pelos pontos atendidos e divida por 1.000. Não use uma recomendação por hectare como dose concentrada por cova sem orientação.
 
-Base para eucalipto — [Embrapa, Implantação de cultivos de eucalipto, figuras 4, 11 e 12 e seção de coroamento](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1010933/1/ApostilaSerieTTEucalipto.pdf). Para sabiá, confirme o preparo com o fornecedor e o técnico conforme o tamanho real das raízes.
+A base para o eucalipto é [Embrapa, Implantação de cultivos de eucalipto, figuras 4, 11 e 12 e seção de coroamento](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1010933/1/ApostilaSerieTTEucalipto.pdf). Para sabiá, confirme o preparo com o fornecedor e o técnico conforme o tamanho real das raízes.
 
 ## 4. Receber e plantar
 
@@ -90,7 +90,7 @@ No dia do plantio de eucalipto, a [Embrapa, Fundamentos técnicos para implanta�
 |---|---|---|
 | D0 | Conferir todos os pontos e fotos de referência | Inventário inicial e custos |
 | D1 a D7 | Visita diária, umidade, ataque de formigas, colo, animais, tombamento | Ficha diária e censo D7 |
-| D8 a D30 | Inspecionar a cada 2–3 dias se o solo permitir, diariamente sob risco | Censos D15 e D30, diagnóstico das perdas |
+| D8 a D30 | Inspecionar a cada 2 a 3 dias se o solo permitir, diariamente sob risco | Censos D15 e D30, diagnóstico das perdas |
 | D31 a D90 | Visita pelo menos semanal se estável, refazer coroamento se necessário e verificar após temporal | Censos D60 e D90, altura em D90 |
 | Mês 4 ao 12 | Inspeção quinzenal se estável, mais frequente em seca, fogo ou pragas | Fechamento mensal, censos M6, M12 e fim da primeira seca |
 | Ano 2 em diante | Vistoria mensal e após eventos críticos, manter proteção e acesso | Inventário semestral, revisão anual de custos e mercado |
@@ -108,12 +108,12 @@ No dia do plantio de eucalipto, a [Embrapa, Fundamentos técnicos para implanta�
 | Mortes juntas ou súbitas | Erro de plantio, animais, sal, praga, produto aplicado | Parar a operação suspeita, delimitar, fotografar, chamar assistência antes de repor |
 | Fumaça ou fogo | Rota segura de saída | Afastar-se e acionar Bombeiros 193. Planejar com assistência técnica os aceiros e o acesso antes da seca |
 
-**Reposição** — Identifique primeiro a causa. Reponha quando corrigida, com umidade e janela adequadas, preferencialmente no início do estabelecimento. Use a mesma espécie e registre a nova origem. Não apague a morte original. Se a posição for inviável, deixe-a marcada e documente qualquer mudança em croqui.
+**Reposição** • Identifique primeiro a causa. Reponha quando corrigida, com umidade e janela adequadas, preferencialmente no início do estabelecimento. Use a mesma espécie e registre a nova origem. Não apague a morte original. Se a posição for inviável, deixe-a marcada e documente qualquer mudança em croqui.
 
 ## 7. Cuidados que divergem ao longo dos anos
 
-**T e C** — Marque árvores tortas, duplas e com ponta quebrada. Para peças retas, avalie com técnico a condução do tronco principal. Evite podar em bloco, cortar a ponta ou desbastar por idade fixa. Registre concorrência das copas, diâmetro e qualidade. A rebrota após a exploração depende da saúde da cepa, genética e água. Compare custo de conduzir brotos com replantar.
+**T e C** • Marque árvores tortas, duplas e com ponta quebrada. Para peças retas, avalie com técnico a condução do tronco principal. Evite podar em bloco, cortar a ponta ou desbastar por idade fixa. Registre concorrência das copas, diâmetro e qualidade. A rebrota após a exploração depende da saúde da cepa, genética e água. Compare custo de conduzir brotos com replantar.
 
-**S** — Conte a planta uma vez e as hastes separadamente. Observe espinhos e acesso para manutenção. Para estacas, várias hastes podem ter valor. Defina raleio com base na retidão e diâmetro que o comprador exige. Observe plântulas fora da parcela e brotos de raiz. Registre e contenha a dispersão cedo com orientação local, especialmente na borda da mata. [Embrapa, Sabiá, seção de manejo](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/309651/1/comtec104.pdf).
+**S** • Conte a planta uma vez e as hastes separadamente. Observe espinhos e acesso para manutenção. Para estacas, várias hastes podem ter valor. Defina raleio com base na retidão e diâmetro que o comprador exige. Observe plântulas fora da parcela e brotos de raiz. Registre e contenha a dispersão cedo com orientação local, especialmente na borda da mata. [Embrapa, Sabiá, seção de manejo](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/309651/1/comtec104.pdf).
 
-**Antes do primeiro corte** — Peça medição técnica das peças úteis, proposta escrita de comprador e orçamento de equipe habilitada para corte, retirada em encosta e transporte. Confira cadastro e comunicação do plantio, declaração de exploração aplicável, documentos florestais e fiscais, destino e acesso. Exija que o orçamento informe quem assume perdas, carregamento e danos. Não improvise derrubada, arraste ou tratamento químico. Registre cada posição cortada, peças aceitas e rejeitadas, receita e decisão de rebrota ou replantio. Crie um novo ciclo sem apagar o primeiro.
+**Antes do primeiro corte** • Peça medição técnica das peças úteis, proposta escrita de comprador e orçamento de equipe habilitada para corte, retirada em encosta e transporte. Confira cadastro e comunicação do plantio, declaração de exploração aplicável, documentos florestais e fiscais, destino e acesso. Exija que o orçamento informe quem assume perdas, carregamento e danos. Não improvise derrubada, arraste ou tratamento químico. Registre cada posição cortada, peças aceitas e rejeitadas, receita e decisão de rebrota ou replantio. Crie um novo ciclo sem apagar o primeiro.

@@ -10,7 +10,7 @@ Faça uma cópia por censo. Em cada parcela, comece no lado de P1 marcado no cro
 - Atual = geração mais recente e estado, por exemplo G0-V, G1-V, G1-M ou vazio confirmado (X). Uma G1 viva não muda a G0 morta.
 - Data = plantio da geração atual. Registre a data anterior no histórico de ocorrências. Nas medidas, use NM para não medido. D5 é diâmetro a 5 cm do chão. Hastes, CAP e DAP detalhados na ficha do arquivo 03.
 - Nota = sinal, providência, número de foto ou exceção de lote. Campo em branco significa pendência de preenchimento. Use traço quando não houver ocorrência.
-- Exemplo fora da contagem — B2-S-L3-P4 com G0 M, atual G1-V, altura 32 cm, D5 NM e nota “reposição, foto 14”.
+- Exemplo fora da contagem • B2-S-L3-P4 com G0 M, atual G1-V, altura 32 cm, D5 NM e nota “reposição, foto 14”.
 
 ## Bloco B1
 

@@ -6,7 +6,7 @@ This file is the single source of truth for language behavior. Read and obey it 
 
 ## Mandatory output language
 
-All natural-language content generated, edited, or presented by the agent **MUST** be Brazilian Portuguese (`pt-BR`), without em-dashes (`—`). This includes:
+All natural-language content generated, edited, or presented by the agent **MUST** be Brazilian Portuguese (`pt-BR`), without em-dashes (`U+2014`). This includes:
 
 - conversation, explanations, questions, summaries, and status updates;
 - project documents, field guides, checklists, inventory sheets, roadmaps, history entries, decisions (`DEC`), and commit messages;
