@@ -23,6 +23,7 @@ Repositório destinado ao planejamento, documentação, acompanhamento e execuç
 │   │   ├── commit/
 │   │   ├── decisao/
 │   │   ├── diagram/
+│   │   ├── exportar_docx/
 │   │   ├── novo_projeto/
 │   │   └── sync/
 │   └── templates/
@@ -58,11 +59,13 @@ Repositório destinado ao planejamento, documentação, acompanhamento e execuç
     ├── curral_bovinos_corte_modulo_500.docx
     ├── projeto_integrador.pdf
     └── piloto_plantio_escalonado_em_talhoes/
-        ├── 00_piloto_plantio_escalonado_em_talhoes.md
-        ├── 01_compras_e_fornecedores.md
-        ├── 02_campo_e_manejo.md
-        ├── 03_registros_e_decisoes.md
-        └── 04_inventario_300.md
+        ├── 00_visao_geral.md
+        ├── 01_licenca_e_registros_legais.md
+        ├── 02_viveiro_de_sabia.md
+        ├── 03_abertura_e_plantio.md
+        ├── 04_manejo_colheita_e_venda.md
+        ├── 05_custos_e_mao_de_obra.md
+        └── 06_fichas_de_campo.md
 ```
 
 ## Descrição das Pastas e Documentos
@@ -85,6 +88,17 @@ Repositório destinado ao planejamento, documentação, acompanhamento e execuç
 | `/decisao` | Registra, substitui ou descarta uma decisão durável (`DEC-NNNN`) em `.metadocs/decisoes/` |
 | `/diagram` | Cria fluxogramas e mapas de processos em Mermaid/ELK no padrão visual executivo |
 | `/commit` | Organiza commits atômicos padronizados em `pt-BR` |
+| `/exportar_docx` | Gera um `.docx` estilizado (capa, sumário, tabelas, fluxogramas) a partir de um projeto em Markdown |
+
+## Exportar Projetos para Word
+
+Os projetos são escritos e mantidos em **Markdown**, que é a versão oficial. Para apresentar ao sócio ou em reuniões da comunidade, gere um **`.docx`** estilizado:
+
+```bash
+.venv/Scripts/python .agents/skills/exportar_docx/scripts/exportar_docx.py projetos/<pasta_do_projeto>
+```
+
+O arquivo sai em `exportacoes/` (fora do Git). Preparação do computador, opções e solução de problemas: [.agents/skills/exportar_docx/README.md](.agents/skills/exportar_docx/README.md).
 
 ## Padrão de Nomenclatura
 

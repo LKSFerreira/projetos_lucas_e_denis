@@ -1,6 +1,6 @@
 ---
 titulo: Roadmap
-atualizado_em: 2026-12-19
+atualizado_em: 2026-12-20
 ---
 
 # Roadmap
@@ -18,17 +18,20 @@ Fonte de verdade do andamento geral do **Projeto Lucas e Denis**. Cada frente te
 - [x] Adaptar governança de agentes (`AGENTS.md`, `.agents/`, `.metadocs/`, `ROADMAP.md`, `HISTORY.md`)
 - [ ] Publicar repositório no GitHub (privado)
 
-## Frente 2 - Piloto de plantio escalonado em talhões (300 árvores)
+## Frente 2 - Plantio escalonado de sabiá em talhões (Sítio Mamoeiro)
 
-**Contexto:** executar o piloto de 300 árvores para madeira de uso rural (eucalipto e sabiá) conforme o roteiro em [projetos/piloto_plantio_escalonado_em_talhoes/00_piloto_plantio_escalonado_em_talhoes.md](projetos/piloto_plantio_escalonado_em_talhoes/00_piloto_plantio_escalonado_em_talhoes.md).
+**Contexto:** 8 talhões anuais de 3 ha (24 ha, de 2027 a 2034) de sabiá para estacas, mourões e lenha, com mudas de viveiro próprio, executados por Lucas e Denis com ajuda de familiares nos picos, sem diaristas. Roteiro em [projetos/piloto_plantio_escalonado_em_talhoes/00_visao_geral.md](projetos/piloto_plantio_escalonado_em_talhoes/00_visao_geral.md).
 
-**Pronto quando:** mudas adquiridas, 300 posições implantadas, inventários iniciais registrados e relatório do ciclo fechado pelos dois sócios.
+**Pronto quando (Fase 1):** talhão 1 (3 ha) plantado em dezembro de 2027 e com a primeira seca atravessada, sobrevivência contada e preço regional de estaca levantado.
 
-- [ ] Concluir definição de área, logística de água e orçamento de mudas (`01_compras_e_fornecedores.md`)
-- [ ] Realizar compra e recebimento das mudas com conferência
-- [ ] Executar marcação, plantio e manejo inicial em campo (`02_campo_e_manejo.md`)
-- [ ] Registrar custos, ocorrências e relatórios mensais (`03_registros_e_decisoes.md`)
-- [ ] Executar censos das 300 posições (`04_inventario_300.md`)
+- [ ] Dar entrada na licença de supressão do talhão 1 com o consultor (jan a mar/2027)
+- [ ] Levantar preço de estaca e mourão com pelo menos 5 compradores (jan a jun/2027)
+- [ ] Escolher e marcar o talhão 1, comprar sementes e fazer o teste de germinação (mar a jun/2027)
+- [ ] Combinar com os familiares a ajuda de novembro e dezembro de 2027 e orçar motocoveador e roçadeira costal (até jul/2027)
+- [ ] Abrir a área, fazer cerca e aceiro (jul a out/2027)
+- [ ] Produzir 6.000 mudas no viveiro (ago a nov/2027)
+- [ ] Plantar o talhão 1 (dez/2027) e informar o plantio ao órgão ambiental
+- [ ] Contar sobrevivência após a primeira seca e decidir o talhão 2 (out/2028)
 
 ## Frente 3 - Infraestrutura e pecuária (Sítio Manga Velha e Sítio Mamoeiro)
 
