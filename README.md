@@ -65,7 +65,8 @@ Repositório destinado ao planejamento, documentação, acompanhamento e execuç
         ├── 03_abertura_e_plantio.md
         ├── 04_manejo_colheita_e_venda.md
         ├── 05_custos_e_mao_de_obra.md
-        └── 06_fichas_de_campo.md
+        ├── 06_fichas_de_campo.md
+        └── ilustracoes/             # 21 figuras geradas por gerar_ilustracoes.py
 ```
 
 ## Descrição das Pastas e Documentos

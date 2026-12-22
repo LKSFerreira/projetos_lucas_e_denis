@@ -1,6 +1,6 @@
 ---
 titulo: Roadmap
-atualizado_em: 2026-12-20
+atualizado_em: 2026-12-21
 ---
 
 # Roadmap
@@ -24,14 +24,16 @@ Fonte de verdade do andamento geral do **Projeto Lucas e Denis**. Cada frente te
 
 **Pronto quando (Fase 1):** talhão 1 (3 ha) plantado em dezembro de 2027 e com a primeira seca atravessada, sobrevivência contada e preço regional de estaca levantado.
 
-- [ ] Dar entrada na licença de supressão do talhão 1 com o consultor (jan a mar/2027)
-- [ ] Levantar preço de estaca e mourão com pelo menos 5 compradores (jan a jun/2027)
-- [ ] Escolher e marcar o talhão 1, comprar sementes e fazer o teste de germinação (mar a jun/2027)
+- [ ] Escolher e marcar o talhão 1, com o aceiro no desenho (jan a mar/2027)
+- [ ] Dar entrada na licença de supressão do talhão 1 com o consultor, incluindo aceiro, DOF e reposição florestal (jan a mar/2027)
+- [ ] Levantar preço de estaca, estacote, mourão e lenha com pelo menos 5 compradores (jan a jun/2027)
+- [ ] Comprar sementes, fazer o teste de germinação, a análise de solo e a medição da água do viveiro (mar a jun/2027)
 - [ ] Combinar com os familiares a ajuda de novembro e dezembro de 2027 e orçar motocoveador e roçadeira costal (até jul/2027)
-- [ ] Abrir a área, fazer cerca e aceiro (jul a out/2027)
-- [ ] Produzir 6.000 mudas no viveiro (ago a nov/2027)
+- [ ] Abrir a área com a autorização em mãos, fazer aceiro e cerca (jul a out/2027)
+- [ ] Produzir 6.000 mudas no viveiro, semeando de 15 a 31 de agosto (jul a nov/2027)
 - [ ] Plantar o talhão 1 (dez/2027) e informar o plantio ao órgão ambiental
-- [ ] Contar sobrevivência após a primeira seca e decidir o talhão 2 (out/2028)
+- [ ] Contar as plantas e decidir se preparam o talhão 2 (fim de abr/2028)
+- [ ] Contar sobrevivência após a primeira seca e confirmar o plantio do talhão 2 (fim de out/2028)
 
 ## Frente 3 - Infraestrutura e pecuária (Sítio Manga Velha e Sítio Mamoeiro)
 
