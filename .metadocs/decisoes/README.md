@@ -8,7 +8,7 @@ Regras: [.agents/rules/documentacao.md](../../.agents/rules/documentacao.md) e s
 
 | Código | Título | Tipo | Data | Arquivo |
 | --- | --- | --- | --- | --- |
-| - | Nenhuma decisão registrada ainda | - | - | - |
+| DEC-0001 | Sabiá nos oito talhões | campo | 2026-12-21 | [DEC-0001_sabia_nos_oito_talhoes.md](DEC-0001_sabia_nos_oito_talhoes.md) |
 
 ## Encerradas (substituídas ou descartadas)
 
