@@ -58,20 +58,24 @@ Repositório destinado ao planejamento, documentação, acompanhamento e execuç
 └── projetos/
     ├── curral_bovinos_corte_modulo_500.docx
     ├── projeto_integrador.pdf
-    └── piloto_plantio_escalonado_em_talhoes/
-        ├── 00_visao_geral.md
-        ├── 01_licenca_e_registros_legais.md
-        ├── 02_viveiro_de_sabia.md
-        ├── 03_abertura_e_plantio.md
-        ├── 04_manejo_colheita_e_venda.md
-        ├── 05_custos_e_mao_de_obra.md
-        ├── 06_fichas_de_campo.md
-        └── ilustracoes/             # 21 figuras geradas por gerar_ilustracoes.py
+    ├── piloto_plantio_escalonado_em_talhoes/
+    │   ├── 00_visao_geral.md
+    │   ├── 01_licenca_e_registros_legais.md
+    │   ├── 02_viveiro_de_sabia.md
+    │   ├── 03_abertura_e_plantio.md
+    │   ├── 04_manejo_colheita_e_venda.md
+    │   ├── 05_custos_e_mao_de_obra.md
+    │   ├── 06_fichas_de_campo.md
+    │   └── ilustracoes/             # 21 figuras geradas por gerar_ilustracoes.py
+    └── rover_agricultor/
+        ├── PRD.md                   # Agricultover: ideia, requisitos, fases e custos
+        ├── roca_de_teste.md         # Teste em São José do Rio Preto, 1º semestre de 2027
+        └── ilustracoes/             # 5 pranchas técnicas e o gerador 3D (gerador/)
 ```
 
 ## Descrição das Pastas e Documentos
 
-- **`projetos/`**: Projetos ativos e planejados em campo (projeto integrador, curral módulo 500 e o piloto de plantio escalonado em talhões).
+- **`projetos/`**: Projetos ativos e planejados em campo (projeto integrador, curral módulo 500, o piloto de plantio escalonado em talhões e o Agricultover, rover agrícola generalista com o braço reBot B601-DM).
 - **`mapeamento_georreferenciamento/`**: Croquis e arquivos `.kmz` (Google Earth) das propriedades e pontos de referência.
 - **`documentos_propriedades/`**: Documentação jurídica e mapas de georreferenciamento organizados por propriedade.
 - **`materiais_estudo/`**: Apostilas, manuais e anotações de referência da EMBRAPA e do curso do SENAR.

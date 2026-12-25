@@ -1,6 +1,6 @@
 ---
 titulo: Roadmap
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-25
 ---
 
 # Roadmap
@@ -44,3 +44,18 @@ Fonte de verdade do andamento geral do **Projeto Lucas e Denis**. Cada frente te
 - [ ] Revisar prioridades entre pastagem, água, cercas e curral (`projetos/curral_bovinos_corte_modulo_500.docx`)
 - [ ] Estruturar novos projetos piloto em `projetos/` a partir do modelo padronizado
 - [ ] Consolidar documentação e georreferenciamento pendente das propriedades
+
+## Frente 4 - Agricultover, rover agrícola generalista
+
+**Contexto:** uma base que anda e um braço pronto, o reBot B601-DM, com mão em forma de pinça, que faz o serviço e aprende por demonstração. Um extensor na base do braço dá o alcance que falta. Começa pelo tomate (plantio da muda e fitação) e depois aprende outras tarefas e culturas, sem trocar de robô. Ideia, fases e custos em [projetos/rover_agricultor/PRD.md](projetos/rover_agricultor/PRD.md). Teste em São José do Rio Preto, em [projetos/rover_agricultor/roca_de_teste.md](projetos/rover_agricultor/roca_de_teste.md).
+
+**Pronto quando (Fases 0 e 1):** testes da pinça e da volta do fitilho na estaca registrados na roça, e o braço de mesa pegando mudas com 9 acertos em 10.
+
+- [x] Definir o local e o formato da roça de teste: 10 × 20 m, 3 leiras e 2 ruas
+- [x] Escolher o braço: reBot Arm B601-DM, com extensor na base ([DEC-0002](.metadocs/decisoes/DEC-0002_braco_rebot_com_extensor_na_base.md))
+- [ ] Testar a germinação de 20 sementes e desenhar a ponta do dedo no 3D Builds (jan/2027)
+- [ ] Confirmar o dia aberto do Fab Lab do SESI e imprimir as pontas de dedo (fev/2027)
+- [ ] Semear 120 sementes (até 20/02/2027) e plantar 90 mudas (2ª quinzena de mar/2027)
+- [ ] Fazer o teste da pinça e cronometrar os três jeitos de fitar (mar a jun/2027)
+- [ ] Montar o SO-101 e ensinar a primeira tarefa, se couber no orçamento (abr e mai/2027)
+- [ ] Simular frete e imposto do reBot e decidir a data da compra (jun/2027)
