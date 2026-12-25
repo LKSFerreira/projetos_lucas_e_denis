@@ -9,6 +9,7 @@ Regras: [.agents/rules/documentacao.md](../../.agents/rules/documentacao.md) e s
 | Código | Título | Tipo | Data | Arquivo |
 | --- | --- | --- | --- | --- |
 | DEC-0001 | Sabiá nos oito talhões | campo | 2026-12-21 | [DEC-0001_sabia_nos_oito_talhoes.md](DEC-0001_sabia_nos_oito_talhoes.md) |
+| DEC-0002 | Braço reBot B601-DM no Agricultover, com extensor na base | infraestrutura, compras | 2026-12-25 | [DEC-0002_braco_rebot_com_extensor_na_base.md](DEC-0002_braco_rebot_com_extensor_na_base.md) |
 
 ## Encerradas (substituídas ou descartadas)
 

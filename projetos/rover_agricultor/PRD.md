@@ -77,6 +77,8 @@ O extensor tem três peças simples, que qualquer serralheiro faz:
 
 **Não é trilho.** Ele só se mexe com o rover parado e o pino solto. Durante o trabalho nada desliza, então a poeira não tem o que travar.
 
+**A altura muda à mão, com o pino.** Ela só muda uma vez por serviço. O motor pode entrar no futuro, conforme a necessidade e a evolução do projeto. Decidido pelo Lucas em 25/12/2026 ([DEC-0002](../../.metadocs/decisoes/DEC-0002_braco_rebot_com_extensor_na_base.md)).
+
 **Quanto de leira o braço alcança sem o rover andar** (estimativa, seção 13):
 
 | Serviço | Braço no meio, sem extensor | Extensor embaixo, a 50 cm | Extensor no alto, a 1 m |
@@ -398,10 +400,9 @@ Preços de 25/12/2026, sem frete e impostos de importação. Em branco é porque
 
 | Nº | Decisão | Recomendação |
 |---|---|---|
-| **1** | O extensor muda de altura à mão, com pino, ou já nasce com motor? | À mão. A altura muda uma vez por serviço. Motor só se fizer falta |
-| **2** | Comprar o SO-101 antes do reBot? | Sim, para errar no barato. Se o dinheiro apertar, dá para ir direto ao reBot |
-| **3** | Qual a segunda cultura, para provar que é generalista? | Uma de muda pequena e ciclo curto, como alface |
-| **4** | Qual o teto de gasto até junho de 2027? | Roça, kit de estudo e SO-101 |
+| **1** | Comprar o SO-101 antes do reBot? | Sim, para errar no barato. Se o dinheiro apertar, dá para ir direto ao reBot |
+| **2** | Qual a segunda cultura, para provar que é generalista? | Uma de muda pequena e ciclo curto, como alface |
+| **3** | Qual o teto de gasto até junho de 2027? | Roça, kit de estudo e SO-101 |
 
 ## 13. As contas por trás das estimativas
 
