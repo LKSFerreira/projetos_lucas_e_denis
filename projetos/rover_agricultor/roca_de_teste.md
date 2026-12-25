@@ -113,7 +113,7 @@ A Embrapa indica plantar quando a média fica entre 18 e 25 °C, com pouca chuva
 
 | Passo | O que fazer | O que ensina para o rover | Custo |
 |---|---|---|---|
-| **1** | Criar a **ponta do dedo** no 3D Builds, com o texto pronto da seção 8 do [PRD.md](PRD.md) | Medir, desenhar e corrigir uma peça | Incluído no plano Pro |
+| **1** | Criar a **ponta do dedo** no 3D Builds, com o [pedido pronto](modelos_3d/rover_completo/pedido_3d_builds.md) | Medir, desenhar e corrigir uma peça | Incluído no plano Pro |
 | **2** | Acender uma luz e mover um motor no **Wokwi**, simulador que roda no navegador | Programar uma placa sem comprar nem queimar nada | Grátis para uso pessoal [P3] |
 | **3** | Visitar o **Fab Lab do SESI em Rio Preto** e imprimir as pontas | Usar impressora 3D, com gente para perguntar | Gratuito às segundas, das 13h30 às 16h30, levando o material [P2] |
 | **4** | Montar um **carrinho segue-faixa** com Arduino | Motor, sensor e bateria. É a base em miniatura | Pista: R$ 279 [P1] |

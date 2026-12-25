@@ -303,30 +303,7 @@ Para não travar o formato, o projeto **fixa os encaixes e deixa o resto mudar**
 
 ### A primeira peça: a ponta do dedo
 
-É a parte do rover que toca na planta, e dá para testar já, **em uma pinça de cozinha**. O 3D Builds aceita foto, desenho e arquivo CAD como referência [C1]. Por isso, anexe junto:
-
-- o **dedo original do reBot**, para copiar o encaixe e os furos. É o arquivo `01_Finger.step`, que se baixa [nesta pasta do projeto aberto](https://github.com/Seeed-Projects/reBot-DevArm/tree/main/hardware/reBot_B601_DM/3D_Printed_Parts);
-- a prancha [02_a_mao_faz_o_trabalho.png](ilustracoes/02_a_mao_faz_o_trabalho.png), para mostrar a forma.
-
-Texto pronto para colar:
-
-```text
-Use o 3D Builds para projetar um par de pontas de dedo para a garra do braço reBot Arm B601-DM.
-O robô cuida de pés de tomate. Anexei o dedo original (01_Finger.step) e um desenho do que quero.
-
-- Use o mesmo encaixe e os mesmos furos de parafuso do dedo original.
-- A ponta tem cerca de 15 mm de largura e cantos arredondados, como o polegar e o indicador.
-- A face interna é macia e com textura leve, para segurar sem amassar folha nem caule.
-- A 23 mm da ponta há uma canaleta de ___ mm, para uma fita correr sem escapar com a garra fechada.
-- A extremidade é fina como uma unha, mas sem fio de corte. Serve para beliscar um broto e quebrar
-  dobrando. Não pode cortar o caule.
-- Vou imprimir a ponta em TPU, que é flexível, e o suporte em PETG, em uma mesa de ___ x ___ mm.
-  A peça precisa ser lavável.
-
-Faça três versões da extremidade: mais reta, mais arredondada e com um leve gancho.
-Faça também uma versão que veste por fora de uma pinça de cozinha com ___ mm de largura e
-___ mm de espessura na ponta, para eu testar antes de o braço chegar.
-```
+É a parte do rover que toca na planta, e dá para testar já, **em uma pinça de cozinha**. O 3D Builds aceita foto, desenho e arquivo CAD como referência [C1]. O pedido pronto para colar está em [pedido_3d_builds.md](modelos_3d/rover_completo/pedido_3d_builds.md). Ele pede o rover completo, com a ponta do dedo incluída.
 
 ## 9. O caminho em fases
 
