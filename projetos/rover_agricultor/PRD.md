@@ -10,7 +10,7 @@ relacionados: [.metadocs/decisoes/DEC-0002_braco_rebot_com_extensor_na_base.md]
 
 # Agricultover | PRD do rover agricultor
 
-**Versão 0.5 • 25/12/2026 • Rover generalista com o braço reBot B601-DM, que trabalha com a mão. Nada foi comprado ainda**
+**Versão 0.6 • 25/12/2026 • Rover generalista com o braço reBot B601-DM, que trabalha com a mão. Nada foi comprado ainda**
 
 > **Por onde começar na prática:** [roca_de_teste.md](roca_de_teste.md), com o desenho da roça, o calendário de 2027 e a trilha de estudo do zero.
 >
@@ -75,25 +75,34 @@ O extensor tem três peças simples, que qualquer serralheiro faz:
 - **lança** de 35 cm, que leva o braço para o lado e gira 360° em volta da coluna;
 - **pino**, que trava o giro e a altura: 50 cm, 75 cm ou 1 m do chão.
 
+**O braço é parafusado direto na lança**, com os mesmos 4 parafusos que o prendem na base de plástico de fábrica [B3]. Essa base foi feita para mesa e sai. O fabricante permite adaptar [B3].
+
 **Não é trilho.** Ele só se mexe com o rover parado e o pino solto. Durante o trabalho nada desliza, então a poeira não tem o que travar.
 
 **A altura muda à mão, com o pino.** Ela só muda uma vez por serviço. O motor pode entrar no futuro, conforme a necessidade e a evolução do projeto. Decidido pelo Lucas em 25/12/2026 ([DEC-0002](../../.metadocs/decisoes/DEC-0002_braco_rebot_com_extensor_na_base.md)).
 
-**Quanto de leira o braço alcança sem o rover andar** (estimativa, seção 13):
+**Dois cuidados com o extensor:**
+
+- **Girar só com o braço recolhido e a 70 cm ou mais do chão.** A 50 cm ele trabalha dos lados. De frente e de trás, a lança bate na bandeja e na caixa da eletrônica.
+- **Ter um segundo pino, de segurança.** Luva, lança e braço pesam uns 8 kg (estimativa) e não podem cair quando o pino principal sai.
+
+**Quanto de leira o braço cobre com o rover parado**, sem passar do raio de trabalho que o fabricante recomenda, 45 cm da base ao punho [B5] (estimativa, seção 13):
 
 | Serviço | Braço no meio, sem extensor | Extensor embaixo, a 50 cm | Extensor no alto, a 1 m |
 |---|---|---|---|
 | **Pôr a muda na cova** | Não alcança | **70 cm** | Não alcança |
-| **Tirar mato na leira** | Não alcança | **1 m** | Não alcança |
-| **Fitilho a 30 e a 60 cm** | 70 cm | **1,10 m** | Só a de 60 |
-| **Fitilho a 90 e a 120 cm** | Não alcança | Só a de 90 | **1 m** |
+| **Tirar mato na leira** | Não alcança | **90 cm** | Não alcança |
+| **Fitilho a 30 e a 60 cm** | Não alcança | **80 cm** | Só a de 60 |
+| **Fitilho a 90 e a 120 cm** | Não alcança | Só a de 90 | **80 cm** |
 | **Passar por cima da estaca de 1,30 m** | Não alcança | Não alcança | **70 cm** |
+
+**Esticando tudo**, a mão chega a 1,10 m do meio do rover. É para alcançar de vez em quando, não para o dia todo: esticado, mesmo sem peso na mão, o ombro já faz uma força parecida com a do limite recomendado, e esquenta (estimativa, seção 13).
 
 **Na prática:**
 
 - **Plantar:** extensor embaixo. O braço pega a muda na bandeja do próprio rover, planta 2 pés, e o rover anda 1 m.
 - **Fitar e desbrotar:** extensor no alto. A altura muda uma vez por serviço, não por planta.
-- **Segurança:** a folga contra tombar é de 4 vezes, com o braço todo esticado para o lado mais baixo (estimativa, seção 13).
+- **Segurança:** a folga contra tombar é de 4 vezes com o rover a 72 cm de largura e de 3 vezes a 64 cm, com o braço todo esticado para o lado mais baixo (estimativa, seção 13).
 
 ### O caminho
 
@@ -278,10 +287,13 @@ Para não travar o formato, o projeto **fixa os encaixes e deixa o resto mudar**
 
 **O que qualquer versão da base precisa cumprir:**
 
-- ter **largura regulável**, para caber em ruas diferentes;
+- ter **largura regulável**, para caber em ruas diferentes. Proposta: de 64 a 84 cm. Na roça de teste, a rua tem 80 cm livres, então 64 cm deixam 8 cm de cada lado;
 - não tombar com o braço esticado para o lado;
 - ter força sobrando na terra fofa. Um robô aberto da UCLA, o AgriCruiser, andou bem no asfalto e **não conseguiu se mover no campo na primeira versão**. Resolveu com motores mais fortes e lentos [R3];
+- **virar sem atolar.** Virar no lugar pede mais que o dobro da força de andar reto (estimativa, seção 13), e em terra solta a roda afunda mais em certas curvas [R4]. Por isso, virar na cabeceira, fora da rua;
 - carregar bateria, braço, extensor, bandeja de mudas e rolo de fita, em até 80 kg no total (estimativa).
+
+**Tração proposta:** dois motores de cadeira de rodas, um por lado. Cada um move as duas rodas do seu lado, por corrente com tampa.
 
 **Módulos opcionais, para depois:** segundo braço, bandeja maior, caixa de colheita, toldo com painel solar. O rover tem que trabalhar sem nenhum deles.
 
@@ -292,6 +304,7 @@ Para não travar o formato, o projeto **fixa os encaixes e deixa o resto mudar**
 - **Peças impressas do próprio rover:** PETG, que aguenta uso externo até 80 °C. PLA não serve para o campo: amolece acima de 60 °C e se degrada no sol [M1]. Algumas capas do reBot são de PLA [B3]: se entortarem no sol, imprimir de novo em PETG.
 - **Manutenção:** toda peça deve sair com duas chaves, em até 30 minutos. Cabos com etiqueta. Arquivo de cada peça impressa guardado no repositório. Limpar o braço depois de usar.
 - **Poeira:** o fabricante pede para evitar lugar úmido, quente e com poeira [B4]. Por isso a **capa de tecido** por cima do braço e da garra é obrigatória na roça, e precisa ser conferida a cada uso.
+- **Calor:** o fabricante recomenda usar o braço entre 15 e 35 °C e descansar de 10 a 15 minutos a cada 2 horas [B5]. Acima disso, menos peso e menos velocidade.
 
 ## 8. O 3D Builds da Anthropic
 
@@ -301,9 +314,11 @@ Para não travar o formato, o projeto **fixa os encaixes e deixa o resto mudar**
 - **Não usar para:** garantir que o braço ou o chassi aguentam. O teste de esforço olha uma peça por vez e não considera juntas, tombamento nem pancada [C2].
 - **Guardar:** em 3MF para imprimir e em STEP para editar, em `projetos/rover_agricultor/modelos_3d/`.
 
-### A primeira peça: a ponta do dedo
+### O pedido do rover completo
 
-É a parte do rover que toca na planta, e dá para testar já, **em uma pinça de cozinha**. O 3D Builds aceita foto, desenho e arquivo CAD como referência [C1]. O pedido pronto para colar está em [pedido_3d_builds.md](modelos_3d/rover_completo/pedido_3d_builds.md). Ele pede o rover completo, com a ponta do dedo incluída.
+O texto pronto para colar está em [pedido_3d_builds.md](modelos_3d/rover_completo/pedido_3d_builds.md), com 6 arquivos para anexar. Ele separa o que já está decidido do que é proposta, que o 3D Builds pode melhorar.
+
+O resultado é um projeto **para revisar**, ainda não para mandar fabricar. Dele, a primeira peça que vale imprimir é a **ponta do dedo**: é a que toca na planta e a mais barata de testar.
 
 ## 9. O caminho em fases
 
@@ -314,7 +329,7 @@ O braço vem primeiro, porque é ele que faz o rover. O avanço é por critério
 | **0. Observar** | Roça de teste. Fazer o manejo **com uma pinça na mão**, para descobrir o que dois dedos conseguem | Saber quais tarefas dão certo com dois dedos e em que ponto travam |
 | **1. Braço de mesa** | SO-101. Ensinar a pegar uma muda e a quebrar um broto em galho já cortado | Acertar 9 em cada 10 |
 | **2. reBot no carrinho** | reBot sobre um carrinho empurrado à mão, ligado na tomada, na roça, já com a capa contra poeira | **A mesma mão faz 3 tarefas**, sem trocar de ferramenta: pôr a muda, levar a fita e desbrotar |
-| **3. Base** | Chassi no controle remoto, sem braço | 500 m na terra da roça, com 20 kg, sem atolar. Parada de emergência funciona 10 vezes em 10 |
+| **3. Base** | Chassi no controle remoto, sem braço | 500 m na terra da roça, com 20 kg, e virar na cabeceira, sem atolar. Parada de emergência funciona 10 vezes em 10 |
 | **4. Rover completo** | O mesmo reBot sobre a base, no extensor, no tomate | Uma leira inteira cuidada pelo rover, sem nenhum caule principal quebrado |
 | **5. Prova de generalista** | **Outra cultura, sem mudar nenhuma peça.** Só ensinando | Nova tarefa aprendida só com demonstrações |
 | **6. Módulos** | Só se fizerem falta | O rover continua trabalhando sem eles |
@@ -340,7 +355,7 @@ Preços de 25/12/2026, sem frete e impostos de importação. Em branco é porque
 | **3** | Bateria LiFePO4 24 V 50 Ah | Pista: R$ 2.500 a R$ 2.850 |
 | **3** | Dois motores com redução, usados, de cadeira de rodas | Pista: R$ 1.400 a R$ 2.400 o par |
 | **3** | Placa de controle compatível com ArduPilot | Pista: cerca de US$ 190 |
-| **3** | Metalon, rodas, controle remoto, acionadores, carregador | R$ ___ |
+| **3** | Metalon, rodas, correntes, controle remoto, acionadores, carregador | R$ ___ |
 | **4** | Extensor: tubo, lança, pino e serralheiro | R$ ___ |
 
 **Soma do que tem preço:** cerca de **R$ 4,2 mil a R$ 5,5 mil, mais US$ 1.922**. O imposto sobre o braço importado pode pesar bastante e **precisa ser simulado antes da compra**. Até junho de 2027 dá para ficar só nas fases 0 e 1.
@@ -368,6 +383,10 @@ Preços de 25/12/2026, sem frete e impostos de importação. Em branco é porque
 | Folha esconde a estaca ou o broto | Câmera no punho, que olha por outro ângulo, e outra no alto da coluna |
 | Braço importado quebra e a peça demora | Projeto aberto: imprimir a peça plástica e ter um motor de reserva |
 | **Poeira:** o reBot foi feito para lugar limpo, e a garra corre em um trilho pequeno | Capa de tecido obrigatória e limpeza depois do uso, testadas na Fase 2. Se a garra travar, trocar por uma de dedos articulados |
+| **Calor:** acima de 35 °C o fabricante pede menos peso e menos velocidade [B5] | Trabalhar nas horas frescas. Descansar o braço a cada 2 horas |
+| O braço, dobrado para trás, bate na coluna | Limite de giro no programa, antes da primeira tarefa |
+| A lança cai na troca de altura | Segundo pino e alça. Trocar sempre com o braço recolhido e desligado |
+| O rover atola ou trava ao virar na terra fofa | Testar a curva na Fase 3 e virar na cabeceira |
 | Garra de 18 cm enrosca na folhagem | Desbrotar com a planta nova. Testar garra mais estreita |
 | Levar doença de um pé para outro | Lavar as pontas dos dedos a cada linha. Não mexer com a planta molhada |
 | Tentar ensinar tudo de uma vez | Uma tarefa por vez, com o sinal verde da seção 9 |
@@ -387,12 +406,17 @@ As contas do reBot podem ser refeitas com [contas.py](ilustracoes/gerador/contas
 
 | Conta | Premissas | Resultado |
 |---|---|---|
-| **Alcance em cada serviço** | Medidas e limites das juntas do modelo oficial [B3]. Leira com 20 cm de altura, a 70 cm do meio do rover. Lança de 35 cm. Mão em um ângulo possível para o serviço | Tabela da seção 2 |
+| **Alcance em cada serviço** | Medidas e limites das juntas do modelo oficial [B3]. Leira com 20 cm de altura, a 70 cm do meio do rover. Lança de 35 cm. Mão em um ângulo possível para o serviço. Punho a até 45 cm da base do braço [B5] | Tabela da seção 2 |
 | **Altura alcançada** | Extensor no alto, base do braço a 1 m | Até 1,90 m do chão |
-| **Folga contra tombar** | Rover de 60 kg com peso a 35 cm do chão, rodas a 60 cm, 8% de inclinação lateral, extensor de 5,5 kg no alto, braço esticado para o lado mais baixo, puxando 2 kg | 4 vezes |
+| **Folga contra tombar** | Rover de 60 kg com peso a 35 cm do chão, 8% de inclinação lateral, extensor de 7 kg no alto, braço esticado para o lado mais baixo, puxando 2 kg | 4 vezes a 72 cm de largura. 3 vezes a 64 cm |
+| **Esforço no extensor, parado** | Mesma posição, com os pesos do modelo oficial [B3] | 61 N·m na coluna e 32 N·m na ponta da lança. O pedido do 3D Builds testa com o dobro |
+| **Fixação do braço na lança** | Chapa de aço de 1/4 de polegada, 4 parafusos M4 × 75 e peças do modelo oficial [B3] | 5 mm de rosca. Com chapa de 3/8 seriam 2 mm, pouco para prender |
+| **Giro do extensor** | Volta completa de grau em grau, com o braço na posição de repouso de fábrica [B3] e as medidas do gerador | Livre de 70 cm para cima. A 50 cm, livre só dos lados |
 | **Força para puxar, reBot** | Limites de pico do modelo oficial [B3]: 27 N·m nas três juntas grandes e 7 N·m nas do punho, já contando o peso do braço | 3,8 kg com a mão a 45 cm da base. 1,6 kg todo esticado |
+| **Força no ombro** | Mão apontada para a frente, com o peso do braço | 13 a 20 N·m no limite recomendado, de 1,5 kg a 45 cm [B5]. 15 N·m esticado e sem peso |
 | **Carga com a garra** | 1,5 kg [B1] menos os 0,5 kg da garra [B3] | Cerca de 1 kg |
-| **Força para andar** | 80 kg, terra fofa, subida de 8% | 219 N, ou 33 N·m em cada uma de duas rodas motoras de 40 cm, com folga de 1,5 |
+| **Força para andar** | 80 kg, terra fofa, subida de 8% | 219 N, ou 22 N·m de cada lado. Com folga de 1,5, 33 N·m |
+| **Força para virar no lugar** | 80 kg, terra fofa plana, atrito de 0,7 de lado, eixos a 70 cm. Conta simplificada | 48 N·m de cada lado a 72 cm de largura. 53 N·m a 64 cm |
 | **Perda no fio** | 24 V, 8 A, 100 m, cobre de 2,5 mm² | 11 V |
 | **Recarga solar no sítio** | Painel de 550 W, 4,64 kWh/m² por dia em junho, perdas de 30% | 1.786 Wh por dia |
 
@@ -410,10 +434,12 @@ Consultadas em 25/12/2026.
 | [R1] | *Vision-Language-Action Models for Agricultural Robotics: A Review Towards Embodied Intelligence.* Engineering, 2026. Lido o resumo. [Página](https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2026.06.021) |
 | [R2] | HAFEZI, H. et al. *Robot Learning with Vision-Language-Action Models for Agricultural Manipulation.* 2026. Lido o resumo. [Artigo](https://arxiv.org/abs/2610.26717) |
 | [R3] | *AgriCruiser: an open source agriculture robot for over-the-row navigation.* UCLA, 2025. [Artigo](https://arxiv.org/abs/2509.25056) |
+| [R4] | FISET, J.-S. et al. *Effects of turning radius on skid-steered wheeled robot power consumption on loose soil.* 2021. Lido o resumo, com testes em areia. [Página](https://users.encs.concordia.ca/~kskoniec/publication/fiset2021effects/) |
 | [B1] | Seeed Studio, loja oficial do reBot B601-DM, especificações e preços em 25/12/2026, com promoção de Natal: [montado](https://www.seeedstudio.com/reBot-Arm-B601-DM-p-6740.html), [kit para montar e acessórios](https://www.seeedstudio.com/reBot-Arm-B601-DM-Bundle.html), [garra](https://www.seeedstudio.com/reBot-Arm-B601-DM-Gripper-Kit-p-6751.html) e [dedo macio](https://www.seeedstudio.com/reBot-Soft-Gripper-p-6989.html) |
 | [B2] | SO-101, lista de componentes e preços. [Página](https://physicalailab.io/en/so-101-robot-arm-kit-cost-buy-setup/) |
 | [B3] | Seeed Studio, repositório oficial do reBot: modelo 3D, limites das juntas, lista de peças, garras e galeria da comunidade. Licença CERN-OHL-W 2.0. [GitHub](https://github.com/Seeed-Projects/reBot-DevArm) |
 | [B4] | Seeed Studio, guia de início do B601-DM. [Página](https://wiki.seeedstudio.com/rebot_b601_dm_getting_started/) |
+| [B5] | Seeed Studio, teste de desempenho do B601-DM: carga, raio de trabalho, temperatura e descanso. [GitHub](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/hardware/reBot_B601_DM/performance_testing/Performance_Testing.md) |
 | [A1] | LeRobot (Hugging Face), método ACT. [Página](https://huggingface.co/docs/lerobot/act) |
 | [A2] | LeRobot (Hugging Face), modelo SmolVLA. [Página](https://huggingface.co/docs/lerobot/smolvla) |
 | [A3] | *Universal Manipulation Interface (UMI).* [Página](https://umi-gripper.github.io/) |

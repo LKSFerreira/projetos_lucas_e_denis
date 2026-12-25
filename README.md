@@ -70,7 +70,8 @@ Repositório destinado ao planejamento, documentação, acompanhamento e execuç
     └── rover_agricultor/
         ├── PRD.md                   # Agricultover: ideia, requisitos, fases e custos
         ├── roca_de_teste.md         # Teste em São José do Rio Preto, 1º semestre de 2027
-        └── ilustracoes/             # 5 pranchas técnicas e o gerador 3D (gerador/)
+        ├── ilustracoes/             # 5 pranchas técnicas e o gerador 3D (gerador/)
+        └── modelos_3d/              # Pedido do rover completo para o 3D Builds
 ```
 
 ## Descrição das Pastas e Documentos

@@ -30,7 +30,7 @@ A roça é a **escola do braço**. Antes de comprar o reBot, ela responde:
 
 | Item | Sugestão | Motivo |
 |---|---|---|
-| **Leiras** | 3, de 15 m cada, a 1,40 m uma da outra | Sobra 1 m ou mais em volta para circular |
+| **Leiras** | 3, de 15 m cada, a 1,40 m uma da outra | Sobra 1 m ou mais em volta para circular. A rua fica com 80 cm livres, e o rover passa nela com 64 cm de largura |
 | **Plantas** | 30 por leira, a cada 50 cm: **90 no total** | Cabe nas 200 sementes, com folga |
 | **Estacas** | 6 por leira, a cada 3 m [T1]: 18 no total, **de madeira** | Quanto mais parecidas com as da mata, tortas e de grossuras diferentes, melhor o treino |
 | **Outra metade do terreno** | Livre | Bancada do braço, pista da base e, se o Lucas quiser, um canteiro de **outra cultura**, para provar que o rover é generalista |
@@ -86,7 +86,7 @@ A Embrapa indica plantar quando a média fica entre 18 e 25 °C, com pouca chuva
 
 | Quando | Roça | Estudo e braço |
 |---|---|---|
-| **Janeiro** | Testar 20 sementes em papel úmido | Desenhar a ponta do dedo no 3D Builds. Ligar para o Fab Lab. Simulador |
+| **Janeiro** | Testar 20 sementes em papel úmido | Levar o projeto ao 3D Builds e separar a ponta do dedo para imprimir. Ligar para o Fab Lab. Simulador |
 | **Fevereiro** | Semear 120 sementes até dia 20. As mudas levam cerca de 30 dias [T1] | Imprimir as pontas de dedo. Montar o carrinho segue-faixa |
 | **1ª quinzena de março** | Levantar as leiras, pôr o gotejo, fincar as estacas | Encomendar o SO-101, se couber no orçamento |
 | **2ª quinzena de março** | Plantar 90 mudas, no fim da tarde, com a terra molhada. Teste da pinça | Mudas que sobrarem vão para a bancada |
@@ -113,7 +113,7 @@ A Embrapa indica plantar quando a média fica entre 18 e 25 °C, com pouca chuva
 
 | Passo | O que fazer | O que ensina para o rover | Custo |
 |---|---|---|---|
-| **1** | Criar a **ponta do dedo** no 3D Builds, com o [pedido pronto](modelos_3d/rover_completo/pedido_3d_builds.md) | Medir, desenhar e corrigir uma peça | Incluído no plano Pro |
+| **1** | Levar o **rover completo** ao 3D Builds, com o [pedido pronto](modelos_3d/rover_completo/pedido_3d_builds.md), e separar a **ponta do dedo** para imprimir | Ler um projeto, medir e corrigir uma peça | Incluído no plano Pro |
 | **2** | Acender uma luz e mover um motor no **Wokwi**, simulador que roda no navegador | Programar uma placa sem comprar nem queimar nada | Grátis para uso pessoal [P3] |
 | **3** | Visitar o **Fab Lab do SESI em Rio Preto** e imprimir as pontas | Usar impressora 3D, com gente para perguntar | Gratuito às segundas, das 13h30 às 16h30, levando o material [P2] |
 | **4** | Montar um **carrinho segue-faixa** com Arduino | Motor, sensor e bateria. É a base em miniatura | Pista: R$ 279 [P1] |

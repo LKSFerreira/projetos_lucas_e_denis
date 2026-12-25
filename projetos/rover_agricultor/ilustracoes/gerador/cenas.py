@@ -207,14 +207,14 @@ def visao_geral(saida):
     nova(2200, 1800, 72)
     estudio(1.35, (0.1, 0, 0.65), 0.80)
     chao_de_sombra()
-    P = rover(giro=-14, altura=0.80, ponta=(0.80, -0.27, 0.70), direcao=(0.60, -0.16, -0.78), abre=(0.25, 0.97, 0), abertura=0.05)
+    P = rover(giro=0, altura=0.75, ponta=(0.80, -0.27, 0.67), direcao=(0.60, -0.16, -0.78), abre=(0.25, 0.97, 0), abertura=0.05)
     camera((2.75, -3.65, 1.95), (0.19, -0.02, 0.60), 84, desl=(0, -0.052))
     T = P["T"]
     g = lambda k, q: Vector((T[k] @ np.append(q, 1))[:3])
     fotografar(saida, "visao_geral", ancoras(P, "ponta", "camera", "pino", "lanca", "camera_alta", "coluna",
         braco=g(2, (-0.15, 0.0, -0.065)), garra=g(7, (-0.09, -0.07, 0.0)), dedos=g(7, (-0.018, -0.03, 0.0)), cotovelo=g(3, (0, 0, -0.07)),
-        motor=(0.27, -0.186, 0.23), bateria=(0.0, -0.108, 0.262), roda=(0.35, -0.36, 0.13), bandeja=(0.40, -0.19, 0.51), rolo=(-0.215, 0.06, 0.60),
-        botao=(-0.375, -0.155, 0.548), chassi=(-0.30, -0.207, 0.41), chapa=(-0.12, -0.15, 0.483), pe=(0, 0, 0.485), eletronica=(-0.40, -0.125, 0.54), pneu=(-0.35, -0.36, 0.33)))
+        motor=(0.215, -0.239, 0.275), bateria=(0.0, -0.108, 0.262), roda=(0.35, -0.36, 0.13), bandeja=(0.40, -0.19, 0.51), rolo=(-0.215, 0.06, 0.60),
+        botao=(-0.375, -0.155, 0.548), chassi=(-0.30, -0.189, 0.41), chapa=(-0.12, -0.15, 0.483), pe=(0, 0, 0.485), eletronica=(-0.40, -0.125, 0.54), pneu=(-0.35, -0.36, 0.33)))
 
 
 def _vista(saida, nome, pos, alvo, orto, px, py):
@@ -257,10 +257,10 @@ def alcance_cima(saida):
 def alcance_cima_f(saida):
     nova(1700, 1445, 32)
     estudio(1.5, (0, 0, 1), 0.8)
-    for g, av in ((0, 0.70), (205, 0.72), (285, 0.70)):
+    for g, av in ((0, 0.70), (180, 0.72), (270, 0.70)):
         c, sn = math.cos(math.radians(g)), math.sin(math.radians(g))
         rover(giro=g, altura=0.80, ponta=((0.35 + av) * c, (0.35 + av) * sn, 0.80), direcao=(c, sn, -0.35), abre=(-sn, c, 0), so_braco=True)
-        m.caixa((0.27, 0.05, 0.04), (0.16 * c, 0.16 * sn, 0.81), m.M("fantasma"), 0.004, eixo_x=(c, sn, 0))
+        m.caixa((0.265, 0.05, 0.05), (0.1625 * c, 0.1625 * sn, 0.839), m.M("fantasma"), 0.004, eixo_x=(c, sn, 0))
     fantasmar(bpy.data.objects)
     camera((0, 0, 9), (0, 0.00001, 0), orto=3.60)
     fotografar(saida, "alcance_cima_f")
@@ -503,6 +503,7 @@ def _etapa(saida, n):
     m.fita(ini + cam + [tuple(fim)], 0.0034)
     B = rc.homog(rc.rpy(0, 0, math.atan2(fim.y + 0.35, fim.x - bx)), (bx, -0.35, 0.40))
     P = r.braco(r.pose(fim + d * 0.0225, d, eixo, B), B, 0.003)
+    m.caixa((0.120, 0.210, 0.00635), (bx, -0.395, 0.410825), r.mat("extensor"), 0.002)          # ponta da lança, que segura o braço
     lado = 1 if P["T"][2][1, 2] < 0 else -1               # do lado de quem olha
     r.fitilho_no_braco(P, [(bx, -0.45, 0.30), (bx, -0.44, 0.46)], lado, 0.0032)
     camera((0.05, -1.75, h + 0.60), (0.0, 0, h + 0.18), 52)

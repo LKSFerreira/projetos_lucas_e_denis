@@ -217,7 +217,7 @@ class Prancha:
         self.h.append(f"<div class='carimbo'><div><small>Prancha</small><b>{self.n:02d} / {self.total:02d}</b></div>"
                       f"<div><small>Título</small><b>{curto}</b></div>"
                       f"<div><small>Autoria</small><b>Lucas e Denis</b></div>"
-                      f"<div><small>Revisão</small><b>0.5 • 25/12/2026</b></div></div>")
+                      f"<div><small>Revisão</small><b>0.6 • 25/12/2026</b></div></div>")
         self.h.append(f"<div class='abs nota' style='left:74px;bottom:58px;width:{larg_nota}px'>{nota}</div>")
         marcas = "".join(
             f"<marker id='{i}' viewBox='0 0 12 12' refX='{rx}' refY='6' markerWidth='{t}' markerHeight='{t}' orient='auto' "

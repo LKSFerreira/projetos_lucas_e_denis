@@ -401,48 +401,59 @@ def roda(centro, lado, mat_cubo="laranja"):
 def base(modulos=("bandeja", "rolo"), lado_rolo=1):
     """Base ilustrativa: chassi de tubo, bateria embaixo e chapa furada em cima. Os módulos entram e saem."""
     ex2, yb = ENTRE_EIXOS / 2, BITOLA / 2
-    # longarinas e travessas de tubo quadrado
+    # longarinas e travessas de metalon 40 x 40. A travessa do meio segura o pé da coluna do extensor
     for s in (-1, 1):
-        caixa((0.92, 0.04, 0.04), (0, s * 0.165, 0.375), M("ardosia"), 0.004)
-    for x in (-0.44, -0.16, 0.16, 0.44):
-        caixa((0.04, 0.30, 0.04), (x, 0, 0.375), M("ardosia"), 0.004)
-    # eixos telescópicos: tubo de fora, tubo de dentro, furos e pino
-    for x in (-ex2, ex2):
-        caixa((0.052, 0.36, 0.052), (x, 0, 0.330), M("grafite"), 0.004)
+        caixa((0.92, 0.04, 0.04), (0, s * 0.145, 0.375), M("ardosia"), 0.004)
+    for x in (-0.44, -0.16, 0.0, 0.16, 0.44):
+        caixa((0.04, 0.25, 0.04), (x, 0, 0.375), M("ardosia"), 0.004)
+    # montantes, que ligam o chassi à chapa de cima
+    for x in (-0.44, 0.0, 0.44):
         for s in (-1, 1):
-            caixa((0.040, 0.16, 0.040), (x, s * 0.150, 0.330), M("aluminio"), 0.003)
+            caixa((0.04, 0.04, 0.079), (x, s * 0.145, 0.4345), M("ardosia"), 0.003)
+    # um módulo de tração de cada lado: dois tubos que correm no chassi, duas rodas, um motor e uma corrente.
+    # os tubos dos dois lados passam um ao lado do outro, para o encaixe ser comprido em qualquer largura
+    for s in (-1, 1):
+        for x in (-ex2, ex2):
+            xt = x + s * 0.028
+            caixa((0.052, 0.270, 0.052), (xt, 0, 0.329), M("grafite"), 0.004)
+            caixa((0.040, 0.330, 0.040), (xt, s * 0.050, 0.329), M("aluminio"), 0.003)
             for k in range(3):
-                cilindro(0.0045, 0.0425, (x, s * (0.190 + 0.014 * k), 0.330), M("preto"), (1, 0, 0), 0, 16)
-            cilindro(0.006, 0.075, (x, s * 0.168, 0.330), M("aco"), (1, 0, 0), 0.001, 20)
-            esfera(0.009, (x + 0.040, s * 0.168, 0.330), M("laranja"), sub=3)
+                cilindro(0.0045, 0.0425, (xt, s * (0.158 + 0.016 * k), 0.329), M("preto"), (1, 0, 0), 0, 16)
+            cilindro(0.006, 0.075, (xt, s * 0.122, 0.329), M("aco"), (1, 0, 0), 0.001, 20)
+            esfera(0.009, (xt + 0.040, s * 0.122, 0.329), M("laranja"), sub=3)
             # perna até o cubo
-            chapa([(-0.040, 0.030), (0.040, 0.030), (0.034, -0.110), (0.022, -0.150), (-0.022, -0.150), (-0.034, -0.110)],
-                  0.010, M("claro"), (x, s * 0.222, 0.330), (0, s, 0), (1, 0, 0))
-            cilindro(0.040, 0.020, (x, s * 0.230, 0.200), M("grafite"), (0, 1, 0))
+            chapa([(-0.060, 0.030), (0.060, 0.030), (0.036, -0.110), (0.022, -0.150), (-0.022, -0.150), (-0.036, -0.110)],
+                  0.010, M("claro"), (x, s * 0.2115, 0.329), (0, s, 0), (1, 0, 0))
             roda((x, s * yb, RODA_R), s)
-            # motor com redução, por dentro da roda
-            caixa((0.080, 0.052, 0.090), (x, s * 0.188, 0.205), M("grafite"), 0.008)
-            entre((x - math.copysign(0.03, x), s * 0.186, 0.212), (x - math.copysign(0.185, x), s * 0.150, 0.232), 0.034,
-                  M("preto"))
+        # motor com redução e tampa da corrente que move as duas rodas do lado. Direita na frente, esquerda atrás
+        mx = -s * 0.215
+        caixa((0.090, 0.050, 0.090), (mx, s * 0.180, 0.262), M("grafite"), 0.008)
+        entre((mx - s * 0.02, s * 0.135, 0.262), (mx - s * 0.20, s * 0.135, 0.262), 0.037, M("preto"))
+        tampa = [(-0.400, 0.150), (0.400, 0.150), (0.425, 0.172), (0.425, 0.226), (0.400, 0.248), (0.275, 0.252), (0.245, 0.300),
+                 (0.185, 0.300), (0.155, 0.252), (-0.400, 0.248), (-0.425, 0.226), (-0.425, 0.172)]
+        pol = [(x, z - 0.200) for x, z in tampa]          # no referencial da tampa, x aponta para a frente do lado direito e para trás do esquerdo
+        chapa(pol, 0.020, M("ardosia"), (0, s * 0.2285, 0.200), (0, s, 0), (-s, 0, 0), 0.004)
+        for x in (-0.12, 0.0, 0.12):
+            cilindro(0.005, 0.003, (x, s * 0.2392, 0.200), M("aco"), (0, s, 0), 0.0008, 6)
     # bateria no ponto mais baixo
     caixa((0.30, 0.215, 0.165), (0, 0, 0.262), M("verde"), 0.012)
     for x in (-0.095, 0.095):
         caixa((0.018, 0.225, 0.172), (x, 0, 0.262), M("ardosia"), 0.003)
     for s in (-1, 1):
-        texto("24 V  50 Ah", 0.032, (0, s * 0.1085, 0.262), M("claro"), (0, s, 0), (-s, 0, 0))
+        texto("24 V  50 Ah", 0.032, (0, s * 0.1085, 0.298), M("claro"), (0, s, 0), (-s, 0, 0))
     # painéis laterais com o nome
     perfil = [(-0.415, -0.030), (-0.375, -0.055), (0.375, -0.055), (0.415, -0.030), (0.415, 0.030), (0.385, 0.052),
               (-0.385, 0.052), (-0.415, 0.030)]
     for s in (-1, 1):
         pol = [(x, y) if s < 0 else (-x, y) for x, y in perfil]
-        chapa(pol if s < 0 else pol[::-1], 0.012, M("claro"), (0, s * 0.200, 0.420), (0, s, 0), (-s, 0, 0), 0.003)
-        texto("AGRICULTOVER", 0.058, (0, s * 0.2068, 0.420), M("verde"), (0, s, 0), (-s, 0, 0))
-        caixa((0.76, 0.003, 0.006), (0, s * 0.2065, 0.380), M("laranja"), 0.001)
+        chapa(pol if s < 0 else pol[::-1], 0.012, M("claro"), (0, s * 0.182, 0.420), (0, s, 0), (-s, 0, 0), 0.003)
+        texto("AGRICULTOVER", 0.058, (0, s * 0.1888, 0.420), M("verde"), (0, s, 0), (-s, 0, 0))
+        caixa((0.76, 0.003, 0.006), (0, s * 0.1885, 0.380), M("laranja"), 0.001)
     # frente e traseira
     for s in (-1, 1):
-        chapa([(-0.185, -0.055), (0.185, -0.055), (0.200, -0.030), (0.200, 0.030), (0.185, 0.052), (-0.185, 0.052),
-               (-0.200, 0.030), (-0.200, -0.030)], 0.012, M("claro"), (s * 0.468, 0, 0.420), (s, 0, 0), (0, 1, 0), 0.003)
-        caixa((0.030, 0.40, 0.045), (s * 0.492, 0, 0.345), M("borracha"), 0.012)
+        chapa([(-0.167, -0.055), (0.167, -0.055), (0.182, -0.030), (0.182, 0.030), (0.167, 0.052), (-0.167, 0.052),
+               (-0.182, 0.030), (-0.182, -0.030)], 0.012, M("claro"), (s * 0.468, 0, 0.420), (s, 0, 0), (0, 1, 0), 0.003)
+        caixa((0.030, 0.37, 0.045), (s * 0.492, 0, 0.345), M("borracha"), 0.012)
         for t in (-1, 1):
             cilindro(0.022, 0.012, (s * 0.476, t * 0.140, 0.425), M("ardosia"), (s, 0, 0))
             cilindro(0.016, 0.004, (s * 0.483, t * 0.140, 0.425), M("luz"), (s, 0, 0), 0.001)

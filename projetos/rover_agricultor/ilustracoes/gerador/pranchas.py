@@ -40,14 +40,14 @@ def p00(fotos, tmp, saida):
     P.chamada(9, f("botao", -8, 0), (500, 716), "Botão de parada", "corta a força na hora", "e", 380, cor=V)
     P.chamada(10, f("chassi", -40, 0), (500, 840), "Chassi de metalon", "chapa furada para os módulos", "e", 380, cor=O)
     P.chamada(11, f("bateria", -20, 24), (806, 1080), "Bateria de 24 V e 50 Ah", "no ponto mais baixo", "e", 380, cor=V)
-    P.chamada(12, f("roda", 30, 0), (1300, 1080), "Rodas com motor", "motores usados, de cadeira de rodas", d, 480, cor=V)
+    P.chamada(12, f("roda", 30, 0), (1300, 1080), "Rodas com motor", "2 motores, de cadeira de rodas", d, 480, cor=V)
     # legenda de cores
     P.caixa(1850, 74, 476, 116, "<div style='padding:14px 18px;font-size:28px;line-height:44px'>"
             f"<span class='cor' style='background:{V}'></span>Compra pronto<br><span class='cor' style='background:{O}'></span>A gente faz</div>")
     P.quadro(1850, 214, 476, "O reBot, pelo fabricante", [("Alcance com a garra", "76,7 cm"), ("Carga, sem a garra", "1,5 kg"), ("Abertura dos dedos", "10 cm"), ("Peso", "4,5 kg"),
              ("Giro da base", "300°"), ("Giro do ombro", "220°"), ("Energia", "24 V")])
     P.quadro(1850, 610, 476, "O conjunto, nossas metas", [("Alcance com extensor", "1,10 m"), ("Giro com extensor", "360°"), ("Altura da base", "0,50 a 1 m"),
-             ("Altura alcançada", "1,90 m"), ("Folga contra tombar", "4 vezes"), ("Peso total", "até 80 kg")])
+             ("Altura alcançada", "1,90 m"), ("Largura regulável", "64 a 84 cm"), ("Folga contra tombar", "4 vezes"), ("Peso total", "até 80 kg")])
     # três vistas com cotas
     k = 0.385
     a = P.foto("vista_lateral", 190, 1136, 972 * k)
@@ -62,7 +62,7 @@ def p00(fotos, tmp, saida):
     P.texto(m1(a, -.60, 0)[0] - 28, 1400, "de lado", 25, SUAVE, 600, "right")
     P.texto(m1(b, -.36, 0)[0] - 22, 1400, "de frente", 25, SUAVE, 600, "right")
     P.texto(m1(e, .62, 0)[0], 1400, "de cima", 25, SUAVE, 600)
-    P.salvar(saida, tmp, "O formato da base é livre: este é só um exemplo. Medidas em metros.<br>" + FONTE_BRACO, 1250)
+    P.salvar(saida, tmp, "O formato da base é livre: este é só um exemplo, com 0,72 m de largura. Medidas em metros.<br>" + FONTE_BRACO, 1250)
 
 
 def p01(fotos, tmp, saida):
@@ -76,9 +76,14 @@ def p01(fotos, tmp, saida):
     q = lambda x, y: (o[0] + x * k, o[1] - y * k)
     P.circulo(o, 1.117 * k, "#fff", 9, "rgba(255,150,70,.10)", opac=.75)
     P.circulo(o, 1.117 * k, LARANJA, 4.5, trac="16 11")
+    P.circulo(o, 0.955 * k, "#fff", 8, opac=.65)
+    P.circulo(o, 0.955 * k, VERDE, 4, trac="5 9")
     P.arco(o, 1.117 * k + 26, 118, 166, esp=6, fim="lb", halo=3)
     P.texto(*q(-1.13, .98), "gira 360°", 30, LARANJA, 700)
     P.cota(o, q(1.117 * math.cos(math.radians(-38)), 1.117 * math.sin(math.radians(-38))), "1,10 m", halo=3)
+    P.cota(o, q(0.955 * math.cos(math.radians(-142)), 0.955 * math.sin(math.radians(-142))), "95 cm", halo=3, cor=VERDE)
+    P.texto(*q(1.02, -1.20), "esticado: 1,10 m", 26, LARANJA, 700)
+    P.texto(*q(-1.06, -1.33), "sem forçar: 95 cm", 26, VERDE, 700)
     P.cota(q(1.60, -.70), q(1.60, .70), "1,40 m", halo=3)
     P.cota(q(-1.25, -1.04), q(-.75, -1.04), "50 cm", tam=26, halo=3)
     for x in (-.25, .25):
@@ -119,14 +124,15 @@ def p01(fotos, tmp, saida):
             P.texto(*p(.72, .06), "leira", 26, TINTA, 650)
     sim = lambda t: f"<b style='color:{VERDE}'>{t}</b>"
     nao = "<span style='color:#A33A2A'>não</span>"
-    P.quadro(74, 1138, 1330, "Quanto de leira o braço alcança sem o rover andar", [
-        ("Pôr a muda na cova", nao, sim("70 cm"), nao), ("Tirar mato na leira", nao, sim("1 m"), nao),
-        ("Fitilho a 30 e a 60 cm", sim("70 cm"), sim("1,10 m"), "só a de 60"), ("Fitilho a 90 e a 120 cm", nao, "só a de 90", sim("1 m")),
+    P.quadro(74, 1138, 1330, "Quanto de leira o braço cobre com o rover parado", [
+        ("Pôr a muda na cova", nao, sim("70 cm"), nao), ("Tirar mato na leira", nao, sim("90 cm"), nao),
+        ("Fitilho a 30 e a 60 cm", nao, sim("80 cm"), "só a de 60"), ("Fitilho a 90 e a 120 cm", nao, "só a de 90", sim("80 cm")),
         ("Passar por cima da estaca", nao, nao, sim("70 cm"))],
         cabeca=("Serviço", "Braço no meio, sem extensor", "Extensor embaixo", "Extensor no alto"), centro=True, tam=26, aperta=4)
     P.quadro(1430, 1138, 896, "O extensor", [("Lança, do meio do rover ao braço", "35 cm"), ("Altura da base do braço, com pino", "50 cm, 75 cm ou 1 m"),
-             ("Giro da lança em volta da coluna", "360°"), ("Folga contra tombar, com o braço esticado", "4 vezes")], tam=27)
-    P.salvar(saida, tmp, "Conta feita com as juntas e os limites do modelo oficial. A confirmar em teste.<br>" + FONTE_BRACO, 1250)
+             ("Giro da lança, de 70 cm para cima", "360°"), ("Trabalho a 50 cm de altura", "só dos lados"),
+             ("Folga contra tombar, com o braço esticado", "4 vezes")], tam=27)
+    P.salvar(saida, tmp, "Tabela no raio que o fabricante recomenda: 45 cm da base do braço ao punho. A confirmar em teste.<br>" + FONTE_BRACO, 1250)
 
 
 def p02(fotos, tmp, saida):

@@ -53,7 +53,8 @@ Fonte de verdade do andamento geral do **Projeto Lucas e Denis**. Cada frente te
 
 - [x] Definir o local e o formato da roça de teste: 10 × 20 m, 3 leiras e 2 ruas
 - [x] Escolher o braço: reBot Arm B601-DM, com extensor na base ([DEC-0002](.metadocs/decisoes/DEC-0002_braco_rebot_com_extensor_na_base.md))
-- [ ] Testar a germinação de 20 sementes e desenhar a ponta do dedo no 3D Builds (jan/2027)
+- [ ] Levar o rover completo ao 3D Builds, com o [pedido pronto](projetos/rover_agricultor/modelos_3d/rover_completo/pedido_3d_builds.md), e revisar o resultado (jan/2027)
+- [ ] Testar a germinação de 20 sementes (jan/2027)
 - [ ] Confirmar o dia aberto do Fab Lab do SESI e imprimir as pontas de dedo (fev/2027)
 - [ ] Semear 120 sementes (até 20/02/2027) e plantar 90 mudas (2ª quinzena de mar/2027)
 - [ ] Fazer o teste da pinça e cronometrar os três jeitos de fitar (mar a jun/2027)

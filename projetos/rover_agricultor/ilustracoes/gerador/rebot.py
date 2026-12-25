@@ -69,6 +69,8 @@ def malha(arquivo, material, escala=1.0):
     cam = os.path.join(PASTA, ("colored_" + arquivo + ".stl") if not arquivo.endswith(".stl") else arquivo)
     v, f = _ler_stl(cam)
     v = v * escala
+    if arquivo == "base_link_matte_black":       # tira a base de plástico, de mesa. No rover, os mesmos parafusos prendem o braço no extensor
+        f = f[(v[f][:, :, 2] > 0.0141).any(1)]
     me = bpy.data.meshes.new(nome)
     me.vertices.add(len(v))
     me.vertices.foreach_set("co", v.ravel())
@@ -204,7 +206,9 @@ def garra(T, abertura, dedo="nosso", base=True):
 
 
 def dedo_nosso(T, s):
-    """Ponta de dedo do projeto: suporte rígido parafusado no carrinho e ponta macia com canaleta e borda de unha.
+    """Ponta de dedo do projeto: suporte rígido e ponta macia com canaleta e borda de unha.
+
+    A base copia o encaixe do dedo original: 4 parafusos M3 de cabeça chata, que entram pela frente dela.
 
     No referencial da garra: x aponta para a frente (ponta em 0), y é a abertura (face de dentro em 0), z é a largura.
     """
@@ -226,23 +230,33 @@ def dedo_nosso(T, s):
                 F = [f[::-1] for f in F]
             return V, F
         # (x, face de dentro, face de fora, largura)
-        rig = [(-0.0650, 0.0012, 0.0280, 0.0370), (-0.0560, 0.0012, 0.0280, 0.0370), (-0.0540, 0.0016, 0.0245, 0.0330),
-               (-0.0440, 0.0026, 0.0170, 0.0215), (-0.0380, 0.0030, 0.0140, 0.0170), (-0.0280, 0.0036, 0.0118, 0.0130), (-0.0200, 0.0040, 0.0100, 0.0105)]
+        rig = [(-0.0600, 0.0006, 0.0106, 0.0372), (-0.0560, 0.0006, 0.0108, 0.0340), (-0.0500, 0.0014, 0.0116, 0.0262),
+               (-0.0440, 0.0022, 0.0126, 0.0205), (-0.0380, 0.0030, 0.0130, 0.0170), (-0.0280, 0.0036, 0.0118, 0.0130), (-0.0200, 0.0040, 0.0100, 0.0105)]
+        pe = [(-0.0648, 0.0003, 0.0313, 0.0392), (-0.0589, 0.0003, 0.0313, 0.0392)]
         mac = [(-0.0420, 0.0000, 0.0150, 0.0178), (-0.0400, 0.0000, 0.0160, 0.0186), (-0.0262, 0.0000, 0.0134, 0.0168), (-0.0252, 0.0000, 0.0132, 0.0166),
                (-0.0246, 0.0026, 0.0131, 0.0165), (-0.0206, 0.0026, 0.0124, 0.0163), (-0.0200, 0.0000, 0.0122, 0.0162), (-0.0190, 0.0000, 0.0118, 0.0161),
                (-0.0100, 0.0000, 0.0082, 0.0155), (-0.0040, 0.0000, 0.0048, 0.0138), (-0.0010, 0.0000, 0.0026, 0.0112), (0.0, 0.0002, 0.0018, 0.0090)]
         for suf, sec, mt in (("_a", rig, mat("fosco")), ("_b", mac, m.M("mole"))):
             g = m.Malha()
             g.add(*loft(sec))
+            if suf == "_a":
+                g.add(*loft(pe, pot=0.16))
+                for z in (-0.0165, 0.0165):          # nervuras que ligam a base ao pescoço, como no original
+                    q = [(x, s * y, z + d) for d in (-0.0020, 0.0020) for x, y in ((-0.0592, 0.0080), (-0.0592, 0.0300), (-0.0565, 0.0300), (-0.0475, 0.0080))]
+                    f = [(0, 1, 2, 3), (7, 6, 5, 4)] + [(k, 4 + k, 4 + (k + 1) % 4, (k + 1) % 4) for k in range(4)]
+                    g.add(q, f if s < 0 else [w[::-1] for w in f])
             me = g.malha(nome + suf, [mt])
             me.set_sharp_from_angle(angle=math.radians(50))
     por(bpy.data.meshes[nome + "_a"], T, "dedo_suporte")
     por(bpy.data.meshes[nome + "_b"], T, "dedo_ponta")
     R = Matrix(np.asarray(T).tolist())
     ez = R.to_3x3() @ Vector((0, 0, 1))
-    for z in (-0.0115, 0.0115):
-        c = R @ Vector((-0.0602, s * 0.0283, z))
-        m.cilindro(0.0026, 0.0012, c, m.M("aco"), R.to_3x3() @ Vector((0, s, 0)), 0.0002, 12)
+    ex = R.to_3x3() @ Vector((1, 0, 0))
+    for y in (0.0148, 0.0248):
+        for z in (-0.0075, 0.0075):
+            c = R @ Vector((-0.0587, s * y, z))
+            m.cilindro(0.0030, 0.0008, c, m.M("aco"), ex, 0.0002, 20)
+            m.cilindro(0.0012, 0.0004, c + ex * 0.0005, m.M("preto"), ex, 0, 6)
     return ez
 
 
@@ -275,50 +289,60 @@ def _cabos(T):
 
 
 def extensor(giro=90.0, altura=BAIXO, lanca=LANCA, centro=(0, 0), chapa_z=0.482, topo=1.15, camera=True, olhal=True):
-    """Coluna presa na chapa do rover, com lança que gira 360°, muda de altura e trava com pino."""
+    """Coluna presa no chassi, com lança que gira em volta dela, muda de altura e trava com pino.
+
+    Abaixo de 70 cm a lança só trabalha de lado: de frente ou de trás ela bate nos módulos.
+    """
+    if altura < 0.70 and round(giro) % 180 != 90:
+        raise ValueError("abaixo de 70 cm o extensor só trabalha de lado")
     cx, cy = centro
     a = math.radians(giro)
     er, et = Vector((math.cos(a), math.sin(a), 0)), Vector((-math.sin(a), math.cos(a), 0))
     c, ez = Vector((cx, cy, 0)), Vector((0, 0, 1))
     metal, cor = mat("extensor"), m.M("laranja")
-    # coluna: atravessa a chapa e é presa no chassi por um flange
+    # coluna de 2 polegadas: o pé fica na travessa do chassi e a chapa de cima segura de novo
+    m.cilindro(0.060, 0.008, c + ez * 0.399, metal, chanfro=0.0015)
     m.cilindro(0.066, 0.006, c + ez * (chapa_z + 0.003), metal, chanfro=0.0015)
     for k in range(6):
         b = 2 * math.pi * k / 6 + 0.3
-        m.cilindro(0.0055, 0.005, c + Vector((0.054 * math.cos(b), 0.054 * math.sin(b), chapa_z + 0.008)), m.M("aco"), chanfro=0.0008, seg=6)
-    m.cilindro(0.0280, topo - chapa_z, c + ez * ((topo + chapa_z) / 2), m.M("aluminio"), chanfro=0.002)
-    # luva que corre na coluna só com o pino solto. Fica acima da lança
-    zc, zp = altura + 0.010, altura + 0.075
-    m.cilindro(0.0370, 0.130, c + ez * (altura + 0.055), metal, chanfro=0.003)
-    for z in (altura + 0.032, altura + 0.112):
-        m.cilindro(0.0381, 0.006, c + ez * z, cor, chanfro=0.001)
-    z = chapa_z + 0.043
-    while z < topo - 0.03:                       # furos de altura, a cada 5 cm
-        if not (altura - 0.015 < z < altura + 0.125):
+        m.cilindro(0.0055, 0.004, c + Vector((0.054 * math.cos(b), 0.054 * math.sin(b), chapa_z + 0.0075)), m.M("aco"), chanfro=0.0008, seg=6)
+    m.cilindro(0.0254, topo - 0.395, c + ez * ((topo + 0.395) / 2), m.M("aluminio"), chanfro=0.002)
+    m.cilindro(0.0355, 0.0105, c + ez * (chapa_z + 0.0113), metal, chanfro=0.002)          # batente de baixo
+    # furos a cada 5 cm. Nos de baixo o pino só entra no comprimento do rover, então a lança só trava de lado
+    for k in range(11):
+        z = 0.594 + 0.05 * k
+        if altura - 0.010 < z < altura + 0.130:
+            continue
+        for d in ((1, 0), (0, 1)) if z > 0.79 else ((1, 0),):
+            e = Vector((*d, 0))
             for s in (-1, 1):
-                m.cilindro(0.0048, 0.0012, c + ez * z + et * s * 0.0280, m.M("preto"), et, 0, 16)
-        z += 0.05
-    # pino de trava com argola
-    m.cilindro(0.0048, 0.104, c + ez * zp, m.M("aco"), et, 0.001, 20)
+                m.cilindro(0.0050, 0.0012, c + ez * z + e * s * 0.0254, m.M("preto"), e, 0, 16)
+    # luva que corre na coluna só com o pino solto, com alça para segurar
+    zp = altura + 0.094
+    m.cilindro(0.0335, 0.125, c + ez * (altura + 0.0615), metal, chanfro=0.003)
+    for z in (altura + 0.006, altura + 0.118):
+        m.cilindro(0.0346, 0.006, c + ez * z, cor, chanfro=0.001)
+    m.fio([tuple(c - er * x + ez * (altura + z)) for x, z in ((0.030, 0.022), (0.066, 0.024), (0.078, 0.036), (0.078, 0.090), (0.066, 0.102), (0.030, 0.104))], 0.0052, m.M("borracha"))
+    # pino de trava com argola e, por baixo da luva, o pino de segurança contra queda
+    m.cilindro(0.0050, 0.098, c + ez * zp, m.M("aco"), et, 0.001, 20)
     for s in (-1, 1):
-        m.cilindro(0.0085, 0.005, c + ez * zp + et * s * 0.0385, m.M("aco"), et, 0.001, 24)
-    pts = [c + ez * (zp - 0.016 + 0.016 * math.cos(t)) - et * 0.053 + er * 0.016 * math.sin(t) for t in np.linspace(0, 2 * math.pi, 24)]
+        m.cilindro(0.0085, 0.005, c + ez * zp + et * s * 0.0350, m.M("aco"), et, 0.001, 24)
+    pts = [c + ez * (zp - 0.016 + 0.016 * math.cos(t)) - et * 0.050 + er * 0.016 * math.sin(t) for t in np.linspace(0, 2 * math.pi, 24)]
     m.fio([tuple(q) for q in pts], 0.0021, cor)
-    # lança: tubo quadrado até perto do braço, com a chapa rebaixada na ponta
-    m.caixa((lanca - 0.094, 0.050, 0.040), c + er * ((lanca - 0.094) / 2 + 0.018) + ez * zc, metal, 0.004, eixo_x=er)
-    m.caixa((0.160, 0.218, 0.008), c + er * (lanca + 0.002) + ez * (altura - 0.004), metal, 0.002, eixo_x=er)
-    for s in (-1, 1):
-        m.chapa([(0.205, 0.024), (0.268, 0.024), (0.276, -0.009), (lanca + 0.070, -0.009), (lanca + 0.070, -0.016), (0.262, -0.046), (0.226, -0.046), (0.205, -0.010)],
-                0.005, metal, c + et * s * 0.0275 + ez * altura, er.cross(ez), er, 0.001)
-    for sx in (-1, 1):
-        for sy in (-1, 1):
-            m.cilindro(0.0050, 0.0050, c + er * (lanca + sx * 0.0745) + et * sy * 0.1035 + ez * (altura + 0.0020), m.M("aco"), chanfro=0.0008, seg=6)
+    if altura > 0.60:
+        zs = altura - 0.0065
+        m.cilindro(0.0050, 0.078, c + ez * zs, m.M("aco"), et, 0.001, 20)
+        pts = [c + ez * (zs - 0.012 + 0.012 * math.cos(t)) - et * 0.040 + er * 0.012 * math.sin(t) for t in np.linspace(0, 2 * math.pi, 24)]
+        m.fio([tuple(q) for q in pts], 0.0018, cor)
+    # lança de tubo quadrado, soldada em cima da chapa que recebe o braço. Nada fica abaixo da chapa
+    m.caixa((lanca - 0.085, 0.050, 0.050), c + er * ((lanca - 0.025) / 2) + ez * (altura + 0.039), metal, 0.004, eixo_x=er)
+    m.caixa((0.210, 0.120, 0.00635), c + er * (lanca - 0.045) + ez * (altura + 0.010825), metal, 0.002, eixo_x=er)
     m.cilindro(0.0295, 0.012, c + ez * (topo + 0.004), m.M("preto"), chanfro=0.003)
-    P = dict(pino=c + ez * zp - et * 0.054, coluna=c + ez * (topo - 0.10), luva=c + ez * (altura + 0.055), lanca=c + er * (lanca * 0.45) + ez * (zc + 0.02),
+    P = dict(pino=c + ez * zp - et * 0.050, coluna=c + ez * (topo - 0.10), luva=c + ez * (altura + 0.055), lanca=c + er * (lanca * 0.45) + ez * (altura + 0.064),
              chapa=c + er * lanca + ez * altura, topo=c + ez * topo)
     if olhal:                                    # argola que guia o fitilho do rolo para a mão
-        m.cilindro(0.0035, 0.050, c + ez * (topo - 0.030) - er * 0.045, m.M("aco"), er, 0.0005, 16)
-        co = c + ez * (topo - 0.030) - er * 0.084
+        m.cilindro(0.0035, 0.050, c + ez * (topo - 0.012) - er * 0.045, m.M("aco"), er, 0.0005, 16)
+        co = c + ez * (topo - 0.012) - er * 0.084
         m.fio([tuple(co + ez * 0.015 * math.cos(t) + et * 0.015 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 28)], 0.0030, m.M("aco"))
         P["olhal"] = co
     if camera:                                   # câmera que vê a leira inteira
